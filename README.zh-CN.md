@@ -79,17 +79,23 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/readme/v1.20.0/behavior-idle-clock-zh-CN.png" alt="行为设置中的放映联动与空闲时显示当前时间开关" width="410">
+      <img src="docs/media/readme/v1.20.0/timer-settings-zh-CN.png" alt="v1.20.0 时长设置：默认时长、计时模式、意外退出保护与文件规则" width="410">
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/readme/v1.20.0/behavior-blocklist-zh-CN.png" alt="行为设置底部的超时样式与禁止触发计时双栏黑名单" width="410">
+      <img src="docs/media/readme/v1.20.0/behavior-idle-clock-zh-CN.png" alt="行为设置中的放映联动与空闲时显示当前时间开关" width="410">
     </td>
   </tr>
   <tr>
+    <td align="center"><strong>时长设置、意外退出保护与文件规则</strong></td>
     <td align="center"><strong>放映联动与空闲时显示当前时间</strong></td>
-    <td align="center"><strong>超时样式与禁止触发计时黑名单</strong></td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="docs/media/readme/v1.20.0/behavior-blocklist-zh-CN.png" alt="行为设置底部的超时样式与禁止触发计时双栏黑名单" width="820">
+  <br>
+  <em>超时样式自定义与禁止触发计时双栏程序黑名单。</em>
+</p>
 
 演示联动还支持每份文稿的独立计时规则，以及围绕全屏演示设置自动开始、停止和重置。不需要联动时，也可以独立使用计时器。
 
@@ -108,9 +114,9 @@
 练习时，暂停一下或重新开始都应随手可及。排练控制条默认启用，鼠标靠近计时器即可显示紧凑菜单。
 
 <p align="center">
-  <img src="docs/media/readme/v1.18.0/controls-settings-zh-CN.png" alt="控制设置中已启用显示排练控制条，鼠标穿透未启用" width="820">
+  <img src="docs/media/readme/v1.20.0/controls-hotkeys-zh-CN.png" alt="v1.20.0 快捷键与窗口设置：全局快捷键、排练控制条、鼠标穿透与锁定位置" width="820">
   <br>
-  <em>排练控制条默认启用，鼠标靠近计时器时显示。</em>
+  <em>快捷键与窗口设置：全局快捷键配置与默认启用的排练控制条。</em>
 </p>
 
 <table>
@@ -179,20 +185,39 @@ Free 在结束前、超时后各运行一个**距结束时间最近的已启用 
 
 <table>
   <tr>
-    <td width="50%" align="center"><strong>演示控制与文稿列表（PPT / PDF 筛选）</strong></td>
-    <td width="50%" align="center"><strong>计时临时延长 · 示例数据</strong></td>
+    <td width="33%" align="center"><strong>计时控制与临时加时</strong></td>
+    <td width="33%" align="center"><strong>演示控制与文稿列表</strong></td>
+    <td width="33%" align="center"><strong>会议播控与讲者介绍</strong></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/media/readme/v1.20.0/mobile-presentation-zh-CN.png" alt="v1.20.0 手机端演示页面，展示翻页控制、关闭所有文稿、搜索筛选与 PPT/PDF 徽章" width="300">
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-timer-zh-CN.png" alt="v1.20.0 手机端计时页面：运行控制、情景切换、时长调整与 +30 秒 / +1 分钟加时" width="260">
     </td>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/media/readme/v1.18.0/remote-phone-extension-zh-CN.png" alt="浏览器计时页面中的加30秒和加1分钟按钮，以及示例数据的原计划和当轮临时延长" width="300">
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-presentation-zh-CN.png" alt="v1.20.0 手机端演示页面：翻页控制、关闭所有文稿、搜索筛选与 PPT/PDF 徽章" width="260">
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-conference-zh-CN.png" alt="v1.20.0 手机端会议播控页面：会议背景、暖场视频 VID 缩略图、动效与讲者照片" width="260">
     </td>
   </tr>
 </table>
 
-*浏览器 UI 静态示例：沿用演示页展示翻页，v1.18.0 隔离计时样例展示临时加时。*
+*手机浏览器三页完整遥控界面：计时、演示与会议播控均无需安装 App，扫码即用。*
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/remote-connection-zh-CN.png" alt="v1.20.0 桌面端远程控制设置：局域网二维码、控制链接与浏览器大屏" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/remote-upload-zh-CN.png" alt="v1.20.0 桌面端远程控制与手机文件接收设置：端口管理、保存目录与接收密码" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>远程控制与浏览器大屏入口</strong></td>
+    <td align="center"><strong>端口管理与手机文件接收设置</strong></td>
+  </tr>
+</table>
 
 用手机浏览本机 PPT 文件，需要在**电脑端另行授权**。只连接可信设备，并妥善保管连接二维码和完整 Remote 地址。
 
@@ -234,10 +259,25 @@ Free 在结束前、超时后各运行一个**距结束时间最近的已启用 
 
 **情景模式**可保存整套工作设置：计时、提醒、外观、多屏、控制和文稿规则。提前备好答辩方案，再切换到比赛或课堂方案，无须逐项重新配置。
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/appearance-theme-zh-CN.png" alt="v1.20.0 外观与显示设置：界面主题、配色方案与文字/背景透明度" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/appearance-multidisplay-zh-CN.png" alt="v1.20.0 多屏显示与计时大屏设置：逐页计时样式、所有屏幕同步与目标显示器" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>主题、配色方案与透明度</strong></td>
+    <td align="center"><strong>逐页样式、多屏显示与计时大屏</strong></td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="docs/media/readme/settings-scenarios-zh.png" alt="情景模式设置中已保存的情景模式 1 与管理控件" width="820">
+  <img src="docs/media/readme/v1.20.0/scenarios-settings-zh-CN.png" alt="v1.20.0 情景模式设置：已保存情景、快捷键绑定与标识颜色" width="820">
   <br>
-  <em>保存方案，供下次复用；沿用截图展示情景模式设置。</em>
+  <em>情景模式设置：一键保存并切换整套计时、外观与多屏方案。</em>
 </p>
 
 | 示例情景 | 可以保存的配置 |
@@ -274,11 +314,20 @@ Free 提供一个可用情景及本地多屏显示，Pro 可使用更多情景�
 
 打开**设置 → 其他设置 → 诊断中心**，或使用托盘入口，查看应用、演示观察器、显示器、Remote、Browser Display、授权摘要及更新器状态。
 
-<p align="center">
-  <img src="docs/media/readme/v1.18.0/diagnostics-zh-CN.png" alt="诊断中心的各组状态与复制安全摘要、导出报告操作" width="820">
-  <br>
-  <em>查看状态，复制安全摘要，或导出诊断报告。</em>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/general-settings-zh-CN.png" alt="v1.20.0 通用设置：GitHub/Gitee 更新来源、配置导入导出、日志目录与诊断入口" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.18.0/diagnostics-zh-CN.png" alt="诊断中心的各组状态与复制安全摘要、导出报告操作" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>通用设置：更新源、配置备份与诊断入口</strong></td>
+    <td align="center"><strong>安全诊断中心：复制摘要与导出报告</strong></td>
+  </tr>
+</table>
 
 **复制安全摘要**与**导出诊断报告**只包含白名单中的状态字段，不包含 Remote token、激活资料、文稿路径与内容、原始配置及日志。刷新诊断不会开启试用，也不会联系授权或更新服务。
 

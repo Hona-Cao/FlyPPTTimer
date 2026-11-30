@@ -79,17 +79,23 @@ With compatible desktop **Microsoft PowerPoint**, **WPS Presentation (including 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/media/readme/v1.20.0/behavior-idle-clock-en.png" alt="Behavior settings showing slideshow integration and Show current time when idle toggle" width="410">
+      <img src="docs/media/readme/v1.20.0/timer-settings-en.png" alt="v1.20.0 Timer settings: default duration, mode, accidental exit grace, and per-file rules" width="410">
     </td>
     <td width="50%" align="center">
-      <img src="docs/media/readme/v1.20.0/behavior-blocklist-en.png" alt="Behavior settings showing Overtime Style and dual-pane Ignore Fullscreen Apps blocklist" width="410">
+      <img src="docs/media/readme/v1.20.0/behavior-idle-clock-en.png" alt="Behavior settings showing slideshow integration and Show current time when idle toggle" width="410">
     </td>
   </tr>
   <tr>
+    <td align="center"><strong>Timer duration, grace protection &amp; file rules</strong></td>
     <td align="center"><strong>Slideshow behavior &amp; idle clock</strong></td>
-    <td align="center"><strong>Overtime style &amp; fullscreen app blocklist</strong></td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="docs/media/readme/v1.20.0/behavior-blocklist-en.png" alt="Behavior settings showing Overtime Style and dual-pane Ignore Fullscreen Apps blocklist" width="820">
+  <br>
+  <em>Overtime styling and dual-pane Ignore Fullscreen Apps blocklist.</em>
+</p>
 
 Presentation integration also supports per-deck timing rules and configurable automatic start, stop and reset around fullscreen presentations. You can still run the timer independently when you do not need slideshow integration.
 
@@ -108,9 +114,9 @@ For a five-minute introduction followed by a fifteen-minute keynote, assign each
 During practice, a quick pause or restart should be easy to reach. The rehearsal control bar is enabled by default and appears when you hover near the timer.
 
 <p align="center">
-  <img src="docs/media/readme/v1.18.0/controls-settings-en.png" alt="Controls settings with Show rehearsal controls enabled and click-through disabled" width="820">
+  <img src="docs/media/readme/v1.20.0/controls-hotkeys-en.png" alt="v1.20.0 Hotkeys and Window settings: global shortcuts, rehearsal control bar, click-through, and position lock" width="820">
   <br>
-  <em>Rehearsal controls are enabled by default and appear when you hover near the timer.</em>
+  <em>Hotkeys &amp; Window settings with global shortcuts and the default rehearsal control bar.</em>
 </p>
 
 <table>
@@ -179,20 +185,39 @@ Open **Remote Control** on the PC, then connect a phone browser on the same trus
 
 <table>
   <tr>
-    <td width="50%" align="center"><strong>Presentation control &amp; PPT / PDF list</strong></td>
-    <td width="50%" align="center"><strong>Temporary timer extension · sample data</strong></td>
+    <td width="33%" align="center"><strong>Timer &amp; Round Extension</strong></td>
+    <td width="33%" align="center"><strong>Presentation &amp; PPT/PDF List</strong></td>
+    <td width="33%" align="center"><strong>Conference Stage &amp; Speakers</strong></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/media/readme/v1.20.0/mobile-presentation-en.png" alt="v1.20.0 mobile presentation page showing slide navigation, Close all presentations, search filter and PPT/PDF badges" width="300">
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-timer-en.png" alt="v1.20.0 mobile Timer tab: run controls, scenario switcher, duration adjustment, and +30s / +1m extension" width="260">
     </td>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/media/readme/v1.18.0/remote-phone-extension-en.png" alt="Browser timer page with +30 seconds and +1 minute buttons, original plan and temporary round extension using sample data" width="300">
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-presentation-en.png" alt="v1.20.0 mobile Presentation tab: slide navigation, Close all presentations, search filter, and PPT/PDF badges" width="260">
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-conference-en.png" alt="v1.20.0 mobile Conference Control tab: venue backgrounds, warm-up video VID thumbnail, transitions, and speaker intros" width="260">
     </td>
   </tr>
 </table>
 
-*Static browser UI examples: the retained presentation page shows navigation; the v1.18.0 isolated timer example shows temporary extension.*
+*All three mobile browser remote tabs—Timer, Presentation, and Conference Control—work out of the box with no phone app required.*
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/remote-connection-en.png" alt="v1.20.0 desktop Remote Control settings: LAN QR code, control URL, and Browser Display" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/remote-upload-en.png" alt="v1.20.0 desktop Remote Control and File Receiving settings: port, save folder, and optional password" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Remote connection &amp; Browser Display</strong></td>
+    <td align="center"><strong>Port management &amp; mobile file receiving</strong></td>
+  </tr>
+</table>
 
 Browsing local PPT files from the phone requires **separate permission on the PC**. Connect only trusted devices and keep the connection QR code and full Remote URL private.
 
@@ -234,10 +259,25 @@ The dedicated big-screen view can show time alone or include slide metadata. Cho
 
 **Scenarios** save a working setup: timing, reminders, appearance, displays, controls and presentation rules. Keep a defense setup ready, then switch to a competition or classroom setup without rebuilding each setting.
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/appearance-theme-en.png" alt="v1.20.0 Appearance & Display settings: UI theme, color schemes, and text/background opacity" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/appearance-multidisplay-en.png" alt="v1.20.0 Multi-display & Big Screen Timer settings: per-slide styling, show on all screens, and target display" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Theme, color schemes &amp; opacity</strong></td>
+    <td align="center"><strong>Per-slide style, multi-display &amp; big screen</strong></td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="docs/media/readme/settings-scenarios-en.png" alt="Scenario settings showing saved Scenario 1 and scenario management controls" width="820">
+  <img src="docs/media/readme/v1.20.0/scenarios-settings-en.png" alt="v1.20.0 Scenarios settings: saved scenarios, hotkey binding, and badge color" width="820">
   <br>
-  <em>Saved scenarios for repeat use; this retained screenshot shows the scenario settings.</em>
+  <em>Scenario presets: save and switch full timing, appearance, and display profiles in one click.</em>
 </p>
 
 | Example scenario | A setup you might save |
@@ -274,11 +314,20 @@ A baseline is never chosen automatically. Standalone timer practice does not cre
 
 Open **Settings → Other → Diagnostics Center**, or use its tray entry, to check app, presentation observer, display, Remote, Browser Display, license-summary and updater status.
 
-<p align="center">
-  <img src="docs/media/readme/v1.18.0/diagnostics-en.png" alt="Diagnostics Center with status groups and safe summary and export actions" width="820">
-  <br>
-  <em>Inspect status, copy a safe summary or export a diagnostic report.</em>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/general-settings-en.png" alt="v1.20.0 General settings: GitHub/Gitee update source, config import/export, logs folder, and Diagnostics entry" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.18.0/diagnostics-en.png" alt="Diagnostics Center with status groups and safe summary and export actions" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>General settings: updates, backup &amp; diagnostics</strong></td>
+    <td align="center"><strong>Diagnostics Center: safe summary &amp; export</strong></td>
+  </tr>
+</table>
 
 **Copy safe summary** and **Export diagnostic report** include only allowed status fields. They omit Remote tokens, activation data, presentation paths/content, raw configuration and logs. Refreshing Diagnostics does not start a trial or contact licensing/update services.
 
