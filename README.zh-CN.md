@@ -10,14 +10,14 @@
 [![Architecture](https://img.shields.io/badge/Architecture-x64-555555)](#兼容性)
 [![Rust](https://img.shields.io/badge/Built%20with-Rust-000000?logo=rust&logoColor=white)](#技术)
 [![Slint](https://img.shields.io/badge/UI-Slint-2379F4)](#技术)
-[![Release](https://img.shields.io/github/v/release/Hona-Cao/FlyPPTTimer?label=Release)](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.20.1-blue)](https://gitee.com/hona-cao/fly-ppttimer/releases)
 [![Stars](https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat&logo=github)](https://github.com/Hona-Cao/FlyPPTTimer/stargazers)
 
-**[下载最新版](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)** · **[完整教程](docs/USER_GUIDE.zh-CN.md)** · **[English](README.md)**
+**[下载最新版](https://gitee.com/hona-cao/fly-ppttimer/releases)** · **[完整教程](docs/USER_GUIDE.zh-CN.md)** · **[English](README.md)**
 
 </div>
 
-当前版本：**v1.19.6** · [更新说明](docs/RELEASE_NOTES_v1.19.6.zh-CN.md)
+当前版本：**v1.20.1** · [更新说明](docs/RELEASE_NOTES_v1.20.1.zh-CN.md)
 
 ## 快速安装使用视频教程
 
@@ -37,13 +37,13 @@
 
 在“设置 → 软件更新”中可选择 **GitHub** 或 **Gitee**。[Gitee 仓库](https://gitee.com/hona-cao/fly-ppttimer)仍在维护，两边的附件上线时间可能不同。
 
-**[从 GitHub 下载](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)**
+**[从 Gitee 下载](https://gitee.com/hona-cao/fly-ppttimer/releases)**
 
 选择适合你的 **Windows x64** 发布包：
 
 | 发布包 | 适合谁 | 开始使用 |
 |---|---|---|
-| **Portable 便携版** | 希望把程序放在自己选择的文件夹中 | 将 ZIP 解压到可写文件夹，启动 FlyPPTTimer。 |
+| **Portable 便携版** | 希望清爽即用或放在自定义文件夹中 | 解压后仅含核心程序与简明说明，双击 `FlyPPTTimer.exe` 即可运行。 |
 | **Setup 安装版** | 希望在演示电脑上常规安装 | 解压 Setup 发布包，运行其中的安装程序。 |
 
 两种版本提供相同的计时功能。**Free 满足日常本地演示计时需求**；可选 Pro 功能与需主动确认开启的七日试用见[下方对照](#free-and-pro)。
@@ -62,13 +62,40 @@
 
 ### 单行显示与自定义尺寸
 
-可在单行与双行显示之间切换。单行模式可以选择显示总时间、逐页计时和页码；控制条四个按钮在单行模式下横向排列，双行模式保留 2×2 布局。自定义宽高支持实时预览；单双行共用字号，文字空间不足时扩大窗口而不缩小字体。
+可在单行与双行显示之间切换。单行模式可以选择显示总时间、逐页计时和页码，总时长与单页计时之间采用柔和竖线分隔，单页计时进入 3–4 位数时自动扩展不重叠；不限时模式保持与普通模式一致的紧凑边距。控制条四个按钮在单行模式下横向排列，双行模式保留 2×2 布局。自定义宽高支持实时预览；单双行共用字号，文字空间不足时扩大窗口而不缩小字体。
+
+<p align="center">
+  <img src="docs/media/readme/v1.20.0/single-line-divider.png" alt="v1.20.0 单行显示效果：总时长与逐页计时之间带有柔和竖线分隔，后接页码" width="420">
+  <br>
+  <em>单行模式：总时长与单页计时采用竖线分隔，支持 3–4 位数自适应扩展。</em>
+</p>
 
 ### 1. 时间与演示进度，随时看得见
 
 按需要选择**倒计时、正计时或无限正计时**。悬浮计时器可以置于桌面上层；字体、颜色、透明度与位置都能调整，适应不同幻灯片和观看距离。
 
-配合兼容的桌面版 **Microsoft PowerPoint** 或 **WPS 演示**，浮窗还可显示**当前页 / 总页数**和**当前一次停留在本页的秒数**。返回同一页时，本次停留秒表重新开始；逐页累计用时则可用于后续复盘。
+配合兼容的桌面版 **Microsoft PowerPoint**、**WPS 演示（含 WPS 12+ 与 WPS PDF）** 或通用全屏演示画面，浮窗可自动计时并显示**当前页 / 总页数**和**当前一次停留在本页的秒数**。支持**意外退出保护**（短时退出后恢复同一文稿可继续计时）、**空闲时显示当前时间**（纯净单行时分秒显示，开启后在会议背景与讲者画面上仍保持最高置顶优先级）以及**禁止触发计时**双栏程序黑名单（避免录屏或视频播放器全屏时误触发计时器）。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/timer-settings-zh-CN.png" alt="v1.20.0 时长设置：默认时长、计时模式、意外退出保护与文件规则" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/behavior-idle-clock-zh-CN.png" alt="行为设置中的放映联动与空闲时显示当前时间开关" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>时长设置、意外退出保护与文件规则</strong></td>
+    <td align="center"><strong>放映联动与空闲时显示当前时间</strong></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/media/readme/v1.20.0/behavior-blocklist-zh-CN.png" alt="行为设置底部的超时样式与禁止触发计时双栏黑名单" width="820">
+  <br>
+  <em>超时样式自定义与禁止触发计时双栏程序黑名单。</em>
+</p>
 
 演示联动还支持每份文稿的独立计时规则，以及围绕全屏演示设置自动开始、停止和重置。不需要联动时，也可以独立使用计时器。
 
@@ -87,9 +114,9 @@
 练习时，暂停一下或重新开始都应随手可及。排练控制条默认启用，鼠标靠近计时器即可显示紧凑菜单。
 
 <p align="center">
-  <img src="docs/media/readme/v1.18.0/controls-settings-zh-CN.png" alt="控制设置中已启用显示排练控制条，鼠标穿透未启用" width="820">
+  <img src="docs/media/readme/v1.20.0/controls-hotkeys-zh-CN.png" alt="v1.20.0 快捷键与窗口设置：全局快捷键、排练控制条、鼠标穿透与锁定位置" width="820">
   <br>
-  <em>排练控制条默认启用，鼠标靠近计时器时显示。</em>
+  <em>快捷键与窗口设置：全局快捷键配置与默认启用的排练控制条。</em>
 </p>
 
 <table>
@@ -154,24 +181,43 @@ Free 在结束前、超时后各运行一个**距结束时间最近的已启用 
 
 在电脑打开**远程控制**，让手机在同一可信局域网中用浏览器连接。**手机无需安装专用 App。** 连接界面优先展示操作指引与服务状态，技术选项收在**高级详情**中。
 
-**Pro 浏览器遥控**提供计时命令与演示控制，包括上一页 / 下一页、开始或结束放映、跳转页码及黑屏 / 白屏。还可以管理受控文稿列表、查看逐页用时。
+**Pro 浏览器遥控**提供计时命令与演示控制，包括上一页 / 下一页、开始或结束放映、跳转页码、黑屏 / 白屏、关闭当前文稿 / 关闭所有文稿及退出演示软件。文稿列表支持 `PPT` / `PDF` 类型徽章区分、文件名搜索与筛选、自然数字排序、远程重命名、手机端上传 PDF / 整文件夹以及逐页用时查看。
 
 <table>
   <tr>
-    <td width="50%" align="center"><strong>文稿翻页 · 示例文稿</strong></td>
-    <td width="50%" align="center"><strong>计时临时延长 · 示例数据</strong></td>
+    <td width="33%" align="center"><strong>计时控制与临时加时</strong></td>
+    <td width="33%" align="center"><strong>演示控制与文稿列表</strong></td>
+    <td width="33%" align="center"><strong>会议播控与讲者介绍</strong></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/media/readme/mobile-presentation-zh.png" alt="浏览器演示页面，展示示例文稿、幻灯片翻页和受控文稿列表" width="300">
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-timer-zh-CN.png" alt="v1.20.0 手机端计时页面：运行控制、情景切换、时长调整与 +30 秒 / +1 分钟加时" width="260">
     </td>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/media/readme/v1.18.0/remote-phone-extension-zh-CN.png" alt="浏览器计时页面中的加30秒和加1分钟按钮，以及示例数据的原计划和当轮临时延长" width="300">
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-presentation-zh-CN.png" alt="v1.20.0 手机端演示页面：翻页控制、关闭所有文稿、搜索筛选与 PPT/PDF 徽章" width="260">
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-conference-zh-CN.png" alt="v1.20.0 手机端会议播控页面：会议背景、暖场视频 VID 缩略图、动效与讲者照片" width="260">
     </td>
   </tr>
 </table>
 
-*浏览器 UI 静态示例：沿用演示页展示翻页，v1.18.0 隔离计时样例展示临时加时。*
+*手机浏览器三页完整遥控界面：计时、演示与会议播控均无需安装 App，扫码即用。*
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/remote-connection-zh-CN.png" alt="v1.20.0 桌面端远程控制设置：局域网二维码、控制链接与浏览器大屏" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/remote-upload-zh-CN.png" alt="v1.20.0 桌面端远程控制与手机文件接收设置：端口管理、保存目录与接收密码" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>远程控制与浏览器大屏入口</strong></td>
+    <td align="center"><strong>端口管理与手机文件接收设置</strong></td>
+  </tr>
+</table>
 
 用手机浏览本机 PPT 文件，需要在**电脑端另行授权**。只连接可信设备，并妥善保管连接二维码和完整 Remote 地址。
 
@@ -181,7 +227,31 @@ Free 在结束前、超时后各运行一个**距结束时间最近的已启用 
 
 启用前，可以查看 [Free / Pro 对照](#free-and-pro)和[连接指南](docs/USER_GUIDE.zh-CN.md)，准备适合现场的控制方式。
 
-### 5. 让每块屏幕显示合适的时间
+### 5. 会场控场：会议背景、暖场视频与讲者介绍（Pro）
+
+正式会议场景下，可通过电脑或手机无缝切换投影大屏画面，避免露出桌面或 PPT 结束黑屏：
+
+- **会议背景与原生暖场视频**：支持静态图片与 MP4 / MOV / MKV / WebM / AVI / WMV 暖场视频。内置基于 Windows Media Foundation 的无边框全屏视频播放器（隐藏鼠标、无悬浮栏、按 `Esc` 退出），电脑端支持独立预览窗口，手机端展示视频首帧缩略图。
+- **PDF 独立导入与双端拖拽排序**：支持直接选中本地 PDF 指定页码导出为静态背景图片（不干扰 PowerPoint / WPS）；电脑端与手机端均支持长按拖拽调整素材顺序，提供 60 FPS 无缝转场。
+- **空闲时显示会议背景 & 放映结束后显示会议背景**：扩展屏模式下可常驻默认背景（切换其他背景或讲者照片后关闭即恢复默认）；复制屏 / 单屏模式下支持无键鼠操作达到设定时长（默认 5 秒）自动显示、有操作时自动避让；PPT 放映到结束页时无缝切入会议背景并自动退出演示。
+- **讲者介绍与 PPT 无缝衔接**：为每位讲者配置照片并关联对应 PPT / PDF。播放讲者照片时自动在后台打开或切换焦点至关联文稿；点击「播放 PPT」时自动退出背景或讲者画面并平滑进入放映。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/venue-backgrounds-zh-CN.png" alt="v1.20.0 会议背景设置界面：背景列表、PDF 导入、观众屏预览与空闲/放映后显示背景选项" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/speakers-settings-zh-CN.png" alt="v1.20.0 讲者设置界面：讲者列表、批量导入、讲者照片预览与关联 PPT 绑定" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>会议背景与暖场视频设置</strong></td>
+    <td align="center"><strong>讲者照片与文稿绑定设置</strong></td>
+  </tr>
+</table>
+
+### 6. 让每块屏幕显示合适的时间
 
 演讲者可以看紧凑浮窗，主持人或返看屏则使用**专用全屏大屏计时器**。选择目标 **Monitor（显示器）**、**九宫格定位**，再微调偏移、大小和透明度。
 
@@ -189,10 +259,25 @@ Free 在结束前、超时后各运行一个**距结束时间最近的已启用 
 
 **情景模式**可保存整套工作设置：计时、提醒、外观、多屏、控制和文稿规则。提前备好答辩方案，再切换到比赛或课堂方案，无须逐项重新配置。
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/appearance-theme-zh-CN.png" alt="v1.20.0 外观与显示设置：界面主题、配色方案与文字/背景透明度" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/appearance-multidisplay-zh-CN.png" alt="v1.20.0 多屏显示与计时大屏设置：逐页计时样式、所有屏幕同步与目标显示器" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>主题、配色方案与透明度</strong></td>
+    <td align="center"><strong>逐页样式、多屏显示与计时大屏</strong></td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="docs/media/readme/settings-scenarios-zh.png" alt="情景模式设置中已保存的情景模式 1 与管理控件" width="820">
+  <img src="docs/media/readme/v1.20.0/scenarios-settings-zh-CN.png" alt="v1.20.0 情景模式设置：已保存情景、快捷键绑定与标识颜色" width="820">
   <br>
-  <em>保存方案，供下次复用；沿用截图展示情景模式设置。</em>
+  <em>情景模式设置：一键保存并切换整套计时、外观与多屏方案。</em>
 </p>
 
 | 示例情景 | 可以保存的配置 |
@@ -203,7 +288,7 @@ Free 在结束前、超时后各运行一个**距结束时间最近的已启用 
 
 Free 提供一个可用情景及本地多屏显示，Pro 可使用更多情景。运行或暂停时应用情景，需要在桌面确认开始新一轮；手机发起的切换也遵循此规则。
 
-### 6. 用演示复盘，改进下一次表现
+### 7. 用演示复盘，改进下一次表现
 
 放映结束后打开 **Presentation Review（演示复盘）**，查看**本次有效用时**：有效逐页记录的累计时间，重复访问同一页会累加。这个数值来自页面记录，而非开始到结束之间的时钟跨度。
 
@@ -225,15 +310,24 @@ Free 提供一个可用情景及本地多屏显示，Pro 可使用更多情景�
 
 程序不会自动选择基准。只运行独立计时器的练习，不会生成幻灯片放映复盘记录。
 
-### 7. 用安全诊断报告，帮助定位问题
+### 8. 用安全诊断报告，帮助定位问题
 
 打开**设置 → 其他设置 → 诊断中心**，或使用托盘入口，查看应用、演示观察器、显示器、Remote、Browser Display、授权摘要及更新器状态。
 
-<p align="center">
-  <img src="docs/media/readme/v1.18.0/diagnostics-zh-CN.png" alt="诊断中心的各组状态与复制安全摘要、导出报告操作" width="820">
-  <br>
-  <em>查看状态，复制安全摘要，或导出诊断报告。</em>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/general-settings-zh-CN.png" alt="v1.20.0 通用设置：GitHub/Gitee 更新来源、配置导入导出、日志目录与诊断入口" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.18.0/diagnostics-zh-CN.png" alt="诊断中心的各组状态与复制安全摘要、导出报告操作" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>通用设置：更新源、配置备份与诊断入口</strong></td>
+    <td align="center"><strong>安全诊断中心：复制摘要与导出报告</strong></td>
+  </tr>
+</table>
 
 **复制安全摘要**与**导出诊断报告**只包含白名单中的状态字段，不包含 Remote token、激活资料、文稿路径与内容、原始配置及日志。刷新诊断不会开启试用，也不会联系授权或更新服务。
 
@@ -255,6 +349,7 @@ Free 提供一个可用情景及本地多屏显示，Pro 可使用更多情景�
 | 已保存情景 | 一个可用情景 | 更多情景，最多八个 |
 | 基础演示复盘与诊断中心 | 包含 | 包含 |
 | 手机 Remote 与 Browser Display | 需要 Pro | 包含 |
+| 会场背景、原生暖场视频、PDF 背景导入与讲者控场 | 需要 Pro | 包含 |
 | Remote 当前有限时长一轮 +30 / +60 秒 | 需要 Pro | 包含 |
 | 主动选择排练基准与节奏比较 | 需要 Pro | 包含 |
 
@@ -314,6 +409,8 @@ Pro 不可用时，额外已存提醒点和情景仍会保留；Pro 恢复可用
 | 资料 | 入口 |
 |---|---|
 | 用户指南 | [简体中文](docs/USER_GUIDE.zh-CN.md) · [English](docs/USER_GUIDE.en.md) |
+| v1.20.1 更新说明 | [简体中文](docs/RELEASE_NOTES_v1.20.1.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.20.1.md) |
+| v1.20.0 更新说明 | [简体中文](docs/RELEASE_NOTES_v1.20.0.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.20.0.md) |
 | v1.19.6 更新说明 | [简体中文](docs/RELEASE_NOTES_v1.19.6.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.19.6.md) |
 | v1.19.3 更新说明 | [简体中文](docs/RELEASE_NOTES_v1.19.3.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.19.3.md) |
 | v1.19.3a 测试版更新说明 | [简体中文](docs/RELEASE_NOTES_v1.19.3a.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.19.3a.md) |

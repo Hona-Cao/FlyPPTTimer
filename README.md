@@ -10,14 +10,14 @@ A Windows presentation timer and control companion for **Microsoft PowerPoint** 
 [![Architecture](https://img.shields.io/badge/Architecture-x64-555555)](#compatibility)
 [![Rust](https://img.shields.io/badge/Built%20with-Rust-000000?logo=rust&logoColor=white)](#technology)
 [![Slint](https://img.shields.io/badge/UI-Slint-2379F4)](#technology)
-[![Release](https://img.shields.io/github/v/release/Hona-Cao/FlyPPTTimer?label=Release)](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.20.1-blue)](https://gitee.com/hona-cao/fly-ppttimer/releases)
 [![Stars](https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat&logo=github)](https://github.com/Hona-Cao/FlyPPTTimer/stargazers)
 
-**[Download](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)** · **[User Guide](docs/USER_GUIDE.en.md)** · **[简体中文](README.zh-CN.md)**
+**[Download](https://gitee.com/hona-cao/fly-ppttimer/releases)** · **[User Guide](docs/USER_GUIDE.en.md)** · **[简体中文](README.zh-CN.md)**
 
 </div>
 
-Current version: **v1.19.6** · [Release notes](docs/RELEASE_NOTES_v1.19.6.md)
+Current version: **v1.20.1** · [Release notes](docs/RELEASE_NOTES_v1.20.1.md)
 
 ## Quick-start video tutorial
 
@@ -37,13 +37,13 @@ New to FlyPPTTimer? Watch the **16-minute installation and getting-started walkt
 
 Choose **GitHub** or **Gitee** under Settings → Software Update. The [Gitee repository](https://gitee.com/hona-cao/fly-ppttimer) remains maintained; release assets may appear at different times.
 
-**[Download from GitHub](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)**
+**[Download from Gitee](https://gitee.com/hona-cao/fly-ppttimer/releases)**
 
 Choose the **Windows x64** package that suits your setup:
 
 | Package | Best for | Getting started |
 |---|---|---|
-| **Portable** | Keeping the app in a folder you choose | Extract the ZIP to a writable folder and launch FlyPPTTimer. |
+| **Portable** | Clean, extract-and-run folder deployment | Clean 2-file ZIP (`FlyPPTTimer.exe` + `README.txt`): extract and launch directly. |
 | **Setup** | A regular installation on your presentation PC | Extract the Setup package and run the included installer. |
 
 Both editions provide the same timer features. **Free covers everyday local presentation timing**; optional Pro features and the explicitly started seven-day trial are explained [below](#free-and-pro).
@@ -62,13 +62,40 @@ A thesis defense, a five-minute pitch, a classroom session: each needs a differe
 
 ### Single-line layout and custom sizing
 
-Choose single-line or two-line display. In single-line mode, choose whether to show the total time, per-slide timer and page number. The control bar uses four horizontal buttons in single-line mode and retains its 2×2 layout in two-line mode. Custom window dimensions update live; both layouts share font-size settings, and the window grows to fit text instead of shrinking the font.
+Choose single-line or two-line display. In single-line mode, choose whether to show the total time, per-slide timer and page number; a subtle vertical divider separates total time and per-slide timing while auto-expanding cleanly for 3–4 digit slide times, and Unlimited mode keeps compact left/right margins. The control bar uses four horizontal buttons in single-line mode and retains its 2×2 layout in two-line mode. Custom window dimensions update live; both layouts share font-size settings, and the window grows to fit text instead of shrinking the font.
+
+<p align="center">
+  <img src="docs/media/readme/v1.20.0/single-line-divider.png" alt="v1.20.0 single-line layout showing vertical divider between total time and per-slide timer followed by page count" width="420">
+  <br>
+  <em>Single-line mode with subtle vertical divider and automatic width expansion for 3–4 digit slide times.</em>
+</p>
 
 ### 1. Keep time and slide progress in view
 
 Choose **countdown**, **count up** or **unlimited elapsed timing**. The floating timer can stay on top of your desktop; adjust its font, colors, opacity and position to suit your slides and viewing distance.
 
-With compatible desktop **Microsoft PowerPoint** or **WPS Presentation**, the overlay can also show **current slide / total slides** and the **seconds spent on the current visit to a slide**. Returning to a slide starts a new visit counter; accumulated slide time remains useful for later review.
+With compatible desktop **Microsoft PowerPoint**, **WPS Presentation (including WPS 12+ and WPS PDF)**, or generic fullscreen viewers, the overlay tracks **current slide / total slides** and the **seconds spent on the current visit to a slide**. It also supports **Accidental Exit Grace** (resuming the same deck continues timing), **Show current time when idle** (a clean single-line `HH:MM:SS` clock with highest topmost priority even over conference backgrounds and speaker photos), and a dual-pane **Ignore Fullscreen Apps** blocklist so screen recorders or video players never trigger the timer by mistake.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/timer-settings-en.png" alt="v1.20.0 Timer settings: default duration, mode, accidental exit grace, and per-file rules" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/behavior-idle-clock-en.png" alt="Behavior settings showing slideshow integration and Show current time when idle toggle" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Timer duration, grace protection &amp; file rules</strong></td>
+    <td align="center"><strong>Slideshow behavior &amp; idle clock</strong></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/media/readme/v1.20.0/behavior-blocklist-en.png" alt="Behavior settings showing Overtime Style and dual-pane Ignore Fullscreen Apps blocklist" width="820">
+  <br>
+  <em>Overtime styling and dual-pane Ignore Fullscreen Apps blocklist.</em>
+</p>
 
 Presentation integration also supports per-deck timing rules and configurable automatic start, stop and reset around fullscreen presentations. You can still run the timer independently when you do not need slideshow integration.
 
@@ -87,9 +114,9 @@ For a five-minute introduction followed by a fifteen-minute keynote, assign each
 During practice, a quick pause or restart should be easy to reach. The rehearsal control bar is enabled by default and appears when you hover near the timer.
 
 <p align="center">
-  <img src="docs/media/readme/v1.18.0/controls-settings-en.png" alt="Controls settings with Show rehearsal controls enabled and click-through disabled" width="820">
+  <img src="docs/media/readme/v1.20.0/controls-hotkeys-en.png" alt="v1.20.0 Hotkeys and Window settings: global shortcuts, rehearsal control bar, click-through, and position lock" width="820">
   <br>
-  <em>Rehearsal controls are enabled by default and appear when you hover near the timer.</em>
+  <em>Hotkeys &amp; Window settings with global shortcuts and the default rehearsal control bar.</em>
 </p>
 
 <table>
@@ -154,24 +181,43 @@ While running or paused, switching reminder profiles or applying **any scenario*
 
 Open **Remote Control** on the PC, then connect a phone browser on the same trusted local network. **No phone app is required.** The connection screen prioritizes setup guidance and service status; technical options sit under **Advanced details**.
 
-**Pro browser Remote** provides timer commands and presentation controls, including previous/next slide, starting or ending a slideshow, jumping to a page and black/white screen controls. You can also manage the controlled presentation list and inspect slide timing.
+**Pro browser Remote** provides timer commands and presentation controls, including previous/next slide, starting or ending a slideshow, jumping to a page, black/white screen, closing the current or all presentations, and quitting PowerPoint/WPS. The controlled list includes `PPT` / `PDF` badges, real-time search and type filters, natural numeric sorting, remote rename, mobile PDF/folder upload, and slide timing.
 
 <table>
   <tr>
-    <td width="50%" align="center"><strong>Slide navigation · sample decks</strong></td>
-    <td width="50%" align="center"><strong>Temporary timer extension · sample data</strong></td>
+    <td width="33%" align="center"><strong>Timer &amp; Round Extension</strong></td>
+    <td width="33%" align="center"><strong>Presentation &amp; PPT/PDF List</strong></td>
+    <td width="33%" align="center"><strong>Conference Stage &amp; Speakers</strong></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/media/readme/mobile-presentation-en.png" alt="Browser presentation page with sample deck, slide navigation and controlled presentation list" width="300">
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-timer-en.png" alt="v1.20.0 mobile Timer tab: run controls, scenario switcher, duration adjustment, and +30s / +1m extension" width="260">
     </td>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/media/readme/v1.18.0/remote-phone-extension-en.png" alt="Browser timer page with +30 seconds and +1 minute buttons, original plan and temporary round extension using sample data" width="300">
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-presentation-en.png" alt="v1.20.0 mobile Presentation tab: slide navigation, Close all presentations, search filter, and PPT/PDF badges" width="260">
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="docs/media/readme/v1.20.0/mobile-conference-en.png" alt="v1.20.0 mobile Conference Control tab: venue backgrounds, warm-up video VID thumbnail, transitions, and speaker intros" width="260">
     </td>
   </tr>
 </table>
 
-*Static browser UI examples: the retained presentation page shows navigation; the v1.18.0 isolated timer example shows temporary extension.*
+*All three mobile browser remote tabs—Timer, Presentation, and Conference Control—work out of the box with no phone app required.*
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/remote-connection-en.png" alt="v1.20.0 desktop Remote Control settings: LAN QR code, control URL, and Browser Display" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/remote-upload-en.png" alt="v1.20.0 desktop Remote Control and File Receiving settings: port, save folder, and optional password" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Remote connection &amp; Browser Display</strong></td>
+    <td align="center"><strong>Port management &amp; mobile file receiving</strong></td>
+  </tr>
+</table>
 
 Browsing local PPT files from the phone requires **separate permission on the PC**. Connect only trusted devices and keep the connection QR code and full Remote URL private.
 
@@ -181,7 +227,31 @@ For a separate browser-based timer screen, **Browser Display (Pro)** supplies a 
 
 See the [Free / Pro comparison](#free-and-pro) and [connection guide](docs/USER_GUIDE.en.md) before choosing this workflow.
 
-### 5. Put the right timer on each screen
+### 5. Conference stage: venue backgrounds, warm-up videos & speakers (Pro)
+
+For live conferences and events, switch the audience display seamlessly from either desktop or phone without exposing the Windows desktop or PowerPoint's black end-of-show screen:
+
+- **Venue backgrounds & native warm-up videos**: Supports static images and local videos (MP4, MOV, MKV, WebM, AVI, WMV) via a built-in Windows Media Foundation borderless fullscreen player (hidden cursor, no hover bar, `Esc` to exit), with a desktop preview window and first-frame thumbnails on mobile.
+- **Standalone PDF import & drag-to-reorder**: Export selected PDF pages directly into the background list without invoking PowerPoint or WPS; drag to reorder on both desktop and mobile with fluid 60 FPS transitions.
+- **Idle background & post-show background**: In Extended mode, keep the default conference background pinned whenever idle (restoring automatically when manual cues or speaker photos close); in Mirrored or single-display mode, show the background after configurable inactivity (default 5 seconds) and hide immediately on mouse/keyboard activity. When a PPT slideshow reaches its end screen, seamlessly transition to the conference background and exit the slideshow underneath.
+- **Speaker introductions with linked decks**: Pair each speaker photo with their PPT or PDF. Playing a speaker photo opens or focuses the linked deck underneath; clicking "Start PPT" automatically dismisses any active background or speaker photo and enters the slideshow seamlessly.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/venue-backgrounds-en.png" alt="v1.20.0 Venue backgrounds settings showing background list, Import PDF, audience preview, and idle/post-show background toggles" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/speakers-settings-en.png" alt="v1.20.0 Speakers settings showing speaker list, batch import, photo preview, and Linked PPT binding" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Venue backgrounds &amp; warm-up video settings</strong></td>
+    <td align="center"><strong>Speaker photos &amp; linked deck settings</strong></td>
+  </tr>
+</table>
+
+### 6. Put the right timer on each screen
 
 Use a compact overlay for the speaker and a **dedicated fullscreen timer** for a moderator or confidence monitor. Select the target **monitor**, choose one of **nine anchor positions** and fine-tune offsets, size and opacity.
 
@@ -189,10 +259,25 @@ The dedicated big-screen view can show time alone or include slide metadata. Cho
 
 **Scenarios** save a working setup: timing, reminders, appearance, displays, controls and presentation rules. Keep a defense setup ready, then switch to a competition or classroom setup without rebuilding each setting.
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/appearance-theme-en.png" alt="v1.20.0 Appearance & Display settings: UI theme, color schemes, and text/background opacity" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/appearance-multidisplay-en.png" alt="v1.20.0 Multi-display & Big Screen Timer settings: per-slide styling, show on all screens, and target display" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Theme, color schemes &amp; opacity</strong></td>
+    <td align="center"><strong>Per-slide style, multi-display &amp; big screen</strong></td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="docs/media/readme/settings-scenarios-en.png" alt="Scenario settings showing saved Scenario 1 and scenario management controls" width="820">
+  <img src="docs/media/readme/v1.20.0/scenarios-settings-en.png" alt="v1.20.0 Scenarios settings: saved scenarios, hotkey binding, and badge color" width="820">
   <br>
-  <em>Saved scenarios for repeat use; this retained screenshot shows the scenario settings.</em>
+  <em>Scenario presets: save and switch full timing, appearance, and display profiles in one click.</em>
 </p>
 
 | Example scenario | A setup you might save |
@@ -203,7 +288,7 @@ The dedicated big-screen view can show time alone or include slide metadata. Cho
 
 Free includes one available scenario and local multi-display output. Pro enables additional scenarios. Applying a scenario during a running or paused round requires fresh-round confirmation on the desktop, including requests made from the phone.
 
-### 6. Learn from the completed presentation
+### 7. Learn from the completed presentation
 
 Open **Presentation Review** after a slideshow to see **effective time used**: the sum of valid recorded slide time. Revisited slides accumulate. This measure comes from slide records rather than the wall-clock span between starting and finishing.
 
@@ -225,15 +310,24 @@ The summary compares effective time with the **final target**, highlights the lo
 
 A baseline is never chosen automatically. Standalone timer practice does not create a slideshow Review record.
 
-### 7. Troubleshoot with a safe diagnostic report
+### 8. Troubleshoot with a safe diagnostic report
 
 Open **Settings → Other → Diagnostics Center**, or use its tray entry, to check app, presentation observer, display, Remote, Browser Display, license-summary and updater status.
 
-<p align="center">
-  <img src="docs/media/readme/v1.18.0/diagnostics-en.png" alt="Diagnostics Center with status groups and safe summary and export actions" width="820">
-  <br>
-  <em>Inspect status, copy a safe summary or export a diagnostic report.</em>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.20.0/general-settings-en.png" alt="v1.20.0 General settings: GitHub/Gitee update source, config import/export, logs folder, and Diagnostics entry" width="410">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/media/readme/v1.18.0/diagnostics-en.png" alt="Diagnostics Center with status groups and safe summary and export actions" width="410">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>General settings: updates, backup &amp; diagnostics</strong></td>
+    <td align="center"><strong>Diagnostics Center: safe summary &amp; export</strong></td>
+  </tr>
+</table>
 
 **Copy safe summary** and **Export diagnostic report** include only allowed status fields. They omit Remote tokens, activation data, presentation paths/content, raw configuration and logs. Refreshing Diagnostics does not start a trial or contact licensing/update services.
 
@@ -255,6 +349,7 @@ Start with Free for everyday local timing. Choose Pro when your workflow needs p
 | Saved scenarios | One available scenario | Additional scenarios, up to eight |
 | Base Presentation Review and Diagnostics Center | Included | Included |
 | Phone Remote and Browser Display | Requires Pro | Included |
+| Conference stage (venue backgrounds, native warm-up videos, PDF import & speaker intros) | Requires Pro | Included |
 | Remote +30 / +60 seconds for the current finite round | Requires Pro | Included |
 | Selected rehearsal baseline and pace comparison | Requires Pro | Included |
 
@@ -314,6 +409,8 @@ The top badges describe the current application. This public repository also con
 | Resource | Link |
 |---|---|
 | User guides | [English](docs/USER_GUIDE.en.md) · [简体中文](docs/USER_GUIDE.zh-CN.md) |
+| v1.20.1 release notes | [English](docs/RELEASE_NOTES_v1.20.1.md) · [简体中文](docs/RELEASE_NOTES_v1.20.1.zh-CN.md) |
+| v1.20.0 release notes | [English](docs/RELEASE_NOTES_v1.20.0.md) · [简体中文](docs/RELEASE_NOTES_v1.20.0.zh-CN.md) |
 | v1.19.6 release notes | [English](docs/RELEASE_NOTES_v1.19.6.md) · [简体中文](docs/RELEASE_NOTES_v1.19.6.zh-CN.md) |
 | v1.19.3 release notes | [English](docs/RELEASE_NOTES_v1.19.3.md) · [简体中文](docs/RELEASE_NOTES_v1.19.3.zh-CN.md) |
 | v1.19.3a test build notes | [English](docs/RELEASE_NOTES_v1.19.3a.md) · [简体中文](docs/RELEASE_NOTES_v1.19.3a.zh-CN.md) |
