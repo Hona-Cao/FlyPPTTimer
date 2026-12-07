@@ -30,7 +30,7 @@ concurrency:
 jobs:
   mirror:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 300
     env:
       GH_TOKEN: ${{ github.token }}
       GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
@@ -240,7 +240,8 @@ jobs:
                   [
                       "curl", "--config", "-", "--fail-with-body", "--silent", "--show-error",
                       "--connect-timeout", "20",
-                      "--max-time", "95" if os.environ.get("UPLOAD_DIAGNOSTICS","false").lower()=="true" else "300",
+                      "--max-time", "95" if os.environ.get("UPLOAD_DIAGNOSTICS", "").lower() == "true" else "2700",
+                      "--speed-limit", "1024", "--speed-time", "90",
                       "--write-out", "\nTRANSFER_DIAGNOSTICS http=%{http_code} uploaded=%{size_upload} tls=%{time_appconnect} first_byte=%{time_starttransfer} seconds=%{time_total}\n",
                       "--header", "Expect:",
                       "--form-string", f"owner={owner}",
