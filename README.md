@@ -10,14 +10,14 @@ A Windows presentation timer and control companion for **Microsoft PowerPoint** 
 [![Architecture](https://img.shields.io/badge/Architecture-x64-555555)](#compatibility)
 [![Rust](https://img.shields.io/badge/Built%20with-Rust-000000?logo=rust&logoColor=white)](#technology)
 [![Slint](https://img.shields.io/badge/UI-Slint-2379F4)](#technology)
-[![Release](https://img.shields.io/badge/Release-v1.20.1-blue)](https://gitee.com/hona-cao/fly-ppttimer/releases)
+[![Release](https://img.shields.io/badge/Release-v1.20.2-blue)](https://gitee.com/hona-cao/fly-ppttimer/releases)
 [![Stars](https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat&logo=github)](https://github.com/Hona-Cao/FlyPPTTimer/stargazers)
 
 **[Download](https://gitee.com/hona-cao/fly-ppttimer/releases)** · **[User Guide](docs/USER_GUIDE.en.md)** · **[简体中文](README.zh-CN.md)**
 
 </div>
 
-Current version: **v1.20.1** · [Release notes](docs/RELEASE_NOTES_v1.20.1.md)
+Current version: **v1.20.2** · [Release notes](docs/RELEASE_NOTES_v1.20.2.md)
 
 ## Quick-start video tutorial
 
@@ -355,7 +355,9 @@ Start with Free for everyday local timing. Choose Pro when your workflow needs p
 
 Extra stored Pro reminder points and scenarios remain saved when Pro is unavailable; they become available again with Pro.
 
-The **seven-day trial starts only after explicit confirmation**. See **Settings → Other → Pro License** for the current activation and purchase options.
+The **seven-day trial starts only after explicit confirmation**. To purchase, go to **Settings → General → Buy Pro**.
+
+[AFDIAN automatic delivery](https://afdian.com/a/caohunan) offers 3 months for ¥5, 1 year for ¥10, or a permanent license for ¥20. The app activates in 2–3 seconds after payment and supports self-service deactivation to transfer the license to another device.
 
 ## Quick start
 
@@ -409,6 +411,7 @@ The top badges describe the current application. This public repository also con
 | Resource | Link |
 |---|---|
 | User guides | [English](docs/USER_GUIDE.en.md) · [简体中文](docs/USER_GUIDE.zh-CN.md) |
+| v1.20.2 release notes | [English](docs/RELEASE_NOTES_v1.20.2.md) · [简体中文](docs/RELEASE_NOTES_v1.20.2.zh-CN.md) |
 | v1.20.1 release notes | [English](docs/RELEASE_NOTES_v1.20.1.md) · [简体中文](docs/RELEASE_NOTES_v1.20.1.zh-CN.md) |
 | v1.20.0 release notes | [English](docs/RELEASE_NOTES_v1.20.0.md) · [简体中文](docs/RELEASE_NOTES_v1.20.0.zh-CN.md) |
 | v1.19.6 release notes | [English](docs/RELEASE_NOTES_v1.19.6.md) · [简体中文](docs/RELEASE_NOTES_v1.19.6.zh-CN.md) |
@@ -418,6 +421,8 @@ The top badges describe the current application. This public repository also con
 | v1.18.0 release notes | [English](docs/RELEASE_NOTES_v1.18.0.md) · [简体中文](docs/RELEASE_NOTES_v1.18.0.zh-CN.md) |
 | Bugs and feature requests | [GitHub Issues](https://github.com/Hona-Cao/FlyPPTTimer/issues) |
 | Legal information | [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Brand policy](TRADEMARKS.md) |
+
+Feedback email: [caohunan@foxmail.com](mailto:caohunan@foxmail.com). QQ feedback group: **1019155045**.
 
 For feedback, include the app, Windows and PowerPoint/WPS versions, reproduction steps and a safe Diagnostics summary if relevant. Remove private content, live QR codes and Remote URLs from screenshots.
 

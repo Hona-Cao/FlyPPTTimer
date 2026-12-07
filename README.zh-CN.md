@@ -10,14 +10,14 @@
 [![Architecture](https://img.shields.io/badge/Architecture-x64-555555)](#兼容性)
 [![Rust](https://img.shields.io/badge/Built%20with-Rust-000000?logo=rust&logoColor=white)](#技术)
 [![Slint](https://img.shields.io/badge/UI-Slint-2379F4)](#技术)
-[![Release](https://img.shields.io/badge/Release-v1.20.1-blue)](https://gitee.com/hona-cao/fly-ppttimer/releases)
+[![Release](https://img.shields.io/badge/Release-v1.20.2-blue)](https://gitee.com/hona-cao/fly-ppttimer/releases)
 [![Stars](https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat&logo=github)](https://github.com/Hona-Cao/FlyPPTTimer/stargazers)
 
 **[下载最新版](https://gitee.com/hona-cao/fly-ppttimer/releases)** · **[完整教程](docs/USER_GUIDE.zh-CN.md)** · **[English](README.md)**
 
 </div>
 
-当前版本：**v1.20.1** · [更新说明](docs/RELEASE_NOTES_v1.20.1.zh-CN.md)
+当前版本：**v1.20.2** · [更新说明](docs/RELEASE_NOTES_v1.20.2.zh-CN.md)
 
 ## 快速安装使用视频教程
 
@@ -355,7 +355,9 @@ Free 提供一个可用情景及本地多屏显示，Pro 可使用更多情景�
 
 Pro 不可用时，额外已存提醒点和情景仍会保留；Pro 恢复可用后，可以继续使用。
 
-**七日试用仅在主动确认后开始。** 当前激活及购买入口位于**设置 → 其他设置 → Pro 授权**。
+**七日试用仅在主动确认后开始。** 购买入口位于**设置 → 通用设置 → 购买高级版**。
+
+[爱发电自动发货](https://afdian.com/a/caohunan)：3 个月 ¥5 / 1 年 ¥10 / 永久 ¥20。付款后 2–3 秒自动激活，支持自助取消激活以转移设备。
 
 ## 快速开始
 
@@ -409,6 +411,7 @@ Pro 不可用时，额外已存提醒点和情景仍会保留；Pro 恢复可用
 | 资料 | 入口 |
 |---|---|
 | 用户指南 | [简体中文](docs/USER_GUIDE.zh-CN.md) · [English](docs/USER_GUIDE.en.md) |
+| v1.20.2 更新说明 | [简体中文](docs/RELEASE_NOTES_v1.20.2.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.20.2.md) |
 | v1.20.1 更新说明 | [简体中文](docs/RELEASE_NOTES_v1.20.1.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.20.1.md) |
 | v1.20.0 更新说明 | [简体中文](docs/RELEASE_NOTES_v1.20.0.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.20.0.md) |
 | v1.19.6 更新说明 | [简体中文](docs/RELEASE_NOTES_v1.19.6.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.19.6.md) |
@@ -418,6 +421,8 @@ Pro 不可用时，额外已存提醒点和情景仍会保留；Pro 恢复可用
 | v1.18.0 更新说明 | [简体中文](docs/RELEASE_NOTES_v1.18.0.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.18.0.md) |
 | Bug 与功能建议 | [GitHub Issues](https://github.com/Hona-Cao/FlyPPTTimer/issues) |
 | 法律资料 | [软件许可](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md) · [品牌政策](TRADEMARKS.md) |
+
+反馈邮箱：[caohunan@foxmail.com](mailto:caohunan@foxmail.com)。QQ 反馈群：**1019155045**。
 
 反馈时，请附上应用、Windows 与 PowerPoint / WPS 版本、复现步骤；必要时提供安全诊断摘要。截图中请移除私人内容、真实二维码及 Remote 地址。
 

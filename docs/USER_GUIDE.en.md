@@ -476,14 +476,13 @@ Installation, launch, checking updates and opening Diagnostics do not start a tr
 
 ### Buy and activate Pro
 
-Use the purchase actions in **Pro License** for current plans and per-device prices.
+Choose a plan in **Settings → General → Buy Pro**.
 
-- **Patreon / International:** open the shop from Settings, purchase the one-device permanent license, copy the Patreon activation message containing your Device ID, and send it to the creator in a Patreon direct message. The activation code is returned there after payment verification.
-- **Alipay / Mainland China:** use the built-in payment information, include your receiving email in the payment remark, then email your full Device ID and chosen plan to the activation address shown in Settings. The activation code is returned after payment verification.
+[AFDIAN automatic delivery](https://afdian.com/a/caohunan) offers 3 months for ¥5, 1 year for ¥10, or a permanent license for ¥20. The app activates in 2–3 seconds after payment and supports self-service deactivation to transfer the license to another device.
 
-Enter the issued activation code in Pro License. A supplied **FPTL1 device-bound signed offline license** uses the offline-license input; a purchase receipt alone is not an activation code. Check that the Device ID matches the intended computer. A license for another device cannot be used as a configuration backup.
+Backup codes, existing online activation codes and FPTL1 offline licenses remain supported. The activation field also accepts AFDIAN order numbers.
 
-Annual licenses expire according to their entitlement; permanent licenses follow their issued terms. For activation, expiry, clock or damaged-state errors, read the exact message and contact support if needed. Do not change the system clock or delete license files to attempt to reset entitlement. Configuration import/export, scenarios and Restore defaults do not transfer or reset license state.
+Fixed-term licenses expire according to their entitlement; permanent licenses follow their issued terms. For activation, expiry, clock or damaged-state errors, read the exact message and contact support if needed. Do not change the system clock or delete license files to attempt to reset entitlement. Configuration import/export, scenarios and Restore defaults do not transfer or reset license state.
 
 <a id="maintenance"></a>
 ## 13. Settings, upgrades, migration and backups
@@ -551,6 +550,8 @@ Before an event, rehearse with your own Office/WPS version, actual monitors/scal
 
 <a id="privacy"></a>
 ## 15. Feedback, privacy and legal terms
+
+Open **Settings → General → About → Feedback** to copy the feedback email [caohunan@foxmail.com](mailto:caohunan@foxmail.com) or QQ group number **1019155045**, or export logs.
 
 For help, open a [GitHub issue](https://github.com/Hona-Cao/FlyPPTTimer/issues) or use the contact actions under Other. Include v1.18.0, Windows and PowerPoint/WPS versions, steps, expected/actual behavior and a safe diagnostic summary. Include monitor scaling or network details when relevant.
 
