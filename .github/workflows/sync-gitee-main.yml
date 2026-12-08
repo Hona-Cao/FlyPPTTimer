@@ -3,6 +3,8 @@ name: Sync main to Gitee
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '27 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -36,6 +38,10 @@ jobs:
           git remote add gitee https://gitee.com/hona-cao/fly-ppttimer.git
           git fetch --no-tags gitee refs/heads/main:refs/remotes/gitee/main
           before=$(git rev-parse refs/remotes/gitee/main)
+          if [ "$before" = "$target" ]; then
+            echo "Gitee main is already at $target"
+            exit 0
+          fi
           if ! git merge-base --is-ancestor "$before" "$target"; then
             echo "::error::Gitee main ($before) has commits outside GitHub main ($target). Merge them into GitHub main before retrying."
             exit 1
