@@ -2,6 +2,8 @@
 
 # FlyPPTTimer
 
+**[官方网站](https://flyppttimer.cn/)**
+
 ### 专注演讲，把时间交给 FlyPPTTimer。
 
 面向 **Microsoft PowerPoint** 与 **WPS 演示** 的 Windows 演示计时与现场控制工具。
