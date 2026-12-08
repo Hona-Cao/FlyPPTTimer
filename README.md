@@ -12,10 +12,11 @@ A Windows presentation timer and control companion for **Microsoft PowerPoint** 
 [![Architecture](https://img.shields.io/badge/Architecture-x64-555555)](#compatibility)
 [![Rust](https://img.shields.io/badge/Built%20with-Rust-000000?logo=rust&logoColor=white)](#technology)
 [![Slint](https://img.shields.io/badge/UI-Slint-2379F4)](#technology)
-[![Release](https://img.shields.io/badge/Release-v1.20.2-blue)](https://gitee.com/hona-cao/fly-ppttimer/releases)
+[![Release](https://img.shields.io/badge/Release-v1.20.2-blue)](https://github.com/Hona-Cao/FlyPPTTimer/releases)
+[![Afdian](https://img.shields.io/badge/Afdian-Buy%20Pro-946CE6)](https://afdian.com/a/caohunan)
 [![Stars](https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat&logo=github)](https://github.com/Hona-Cao/FlyPPTTimer/stargazers)
 
-**[Download](https://gitee.com/hona-cao/fly-ppttimer/releases)** · **[User Guide](docs/USER_GUIDE.en.md)** · **[简体中文](README.zh-CN.md)**
+**[Download](https://github.com/Hona-Cao/FlyPPTTimer/releases)** · **[Buy Pro (Afdian)](https://afdian.com/a/caohunan)** · **[User Guide](docs/USER_GUIDE.en.md)** · **[简体中文](README.zh-CN.md)**
 
 </div>
 

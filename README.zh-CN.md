@@ -10,10 +10,11 @@
 [![Architecture](https://img.shields.io/badge/Architecture-x64-555555)](#兼容性)
 [![Rust](https://img.shields.io/badge/Built%20with-Rust-000000?logo=rust&logoColor=white)](#技术)
 [![Slint](https://img.shields.io/badge/UI-Slint-2379F4)](#技术)
-[![Release](https://img.shields.io/badge/Release-v1.20.2-blue)](https://gitee.com/hona-cao/fly-ppttimer/releases)
+[![Release](https://img.shields.io/badge/Release-v1.20.2-blue)](https://github.com/Hona-Cao/FlyPPTTimer/releases)
+[![爱发电](https://img.shields.io/badge/爱发电-购买高级版-946CE6)](https://afdian.com/a/caohunan)
 [![Stars](https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat&logo=github)](https://github.com/Hona-Cao/FlyPPTTimer/stargazers)
 
-**[下载最新版](https://gitee.com/hona-cao/fly-ppttimer/releases)** · **[完整教程](docs/USER_GUIDE.zh-CN.md)** · **[English](README.md)**
+**[下载最新版](https://github.com/Hona-Cao/FlyPPTTimer/releases)** · **[爱发电购买高级版](https://afdian.com/a/caohunan)** · **[完整教程](docs/USER_GUIDE.zh-CN.md)** · **[English](README.md)**
 
 </div>
 
