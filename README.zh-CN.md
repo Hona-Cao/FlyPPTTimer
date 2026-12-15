@@ -35,13 +35,15 @@
 
 ## 下载与安装
 
+[v1.20.5 更新说明](docs/RELEASE_NOTES_v1.20.5.zh-CN.md)
+
 - **GitHub 下载**：[Releases 最新版](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)（更新日志见 [全部版本](https://github.com/Hona-Cao/FlyPPTTimer/releases)）
 - **Gitee 国内镜像**：[Gitee Releases](https://gitee.com/hona-cao/fly-ppttimer/releases)
 - **官方网站**：[flyppttimer.cn](https://flyppttimer.cn/)
 
 | 版本类型 | 适用场景 | 说明 |
 | --- | --- | --- |
-| **便携版**（`portable-win-x64.zip`） | 会议 U 盘、临时演讲电脑、免管理员权限 | 解压即用，配置保存在程序目录中 |
+| **便携版**（`portable-win-x64.zip`） | 会议 U 盘、临时演讲电脑、免管理员权限 | 解压后双击 `FlyPPTTimer.exe`，配置保存在程序目录中 |
 | **安装版**（`setup-win-x64.zip`） | 个人常用电脑、固定会议室/讲台电脑 | 带安装向导，支持开始菜单快捷方式与开机自启 |
 
 > 系统要求：Windows 10 / 11（64 位）。

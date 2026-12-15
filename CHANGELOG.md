@@ -1,5 +1,14 @@
 # CHANGELOG / 更新记录
 
+## v1.20.5 · 2026-12-15
+
+- 远控素材库增加缩略图和多选，支持切换放映屏幕。会场背景视频支持循环播放。
+- 企业版支持管理子账号和签发离线子码。
+- The remote media library adds thumbnails and multiple selection. The remote can switch displays, and meeting background videos loop.
+- Enterprise users can manage seats and issue offline codes.
+
+[简体中文](docs/RELEASE_NOTES_v1.20.5.zh-CN.md) · [English](docs/RELEASE_NOTES_v1.20.5.md)
+
 ## v1.20.2 · 2026-12-07
 
 - 新增高级版自动激活及 3 个月档位；原激活码和设备转移继续可用。

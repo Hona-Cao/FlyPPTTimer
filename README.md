@@ -35,13 +35,15 @@ FlyPPTTimer starts timing automatically the moment you launch a slideshow in Mic
 
 ## Download & Installation
 
+[v1.20.5 release notes](docs/RELEASE_NOTES_v1.20.5.md)
+
 - **GitHub Releases**: [Download Latest](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest) ([All Releases](https://github.com/Hona-Cao/FlyPPTTimer/releases))
 - **Gitee Mirror (China)**: [Gitee Releases](https://gitee.com/hona-cao/fly-ppttimer/releases)
 - **Official Website**: [flyppttimer.cn](https://flyppttimer.cn/)
 
 | Package | Best For | Details |
 | --- | --- | --- |
-| **Portable** (`portable-win-x64.zip`) | USB drives, shared venue PCs, no admin rights | Extract and run; settings stay inside the app folder |
+| **Portable** (`portable-win-x64.zip`) | USB drives, shared venue PCs, no admin rights | Extract the ZIP and run `FlyPPTTimer.exe`. Settings stay in the app folder. |
 | **Installer** (`setup-win-x64.zip`) | Personal laptops, dedicated podium/room PCs | Standard setup wizard with Start Menu shortcut and launch-at-startup |
 
 > System Requirements: Windows 10 / 11 (64-bit).
