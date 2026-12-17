@@ -9,13 +9,13 @@
 [![Afdian](https://img.shields.io/badge/Afdian-Get%20Pro-946CE6?style=flat-square)](https://afdian.com/a/caohunan)
 [![Stars](https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat-square)](https://github.com/Hona-Cao/FlyPPTTimer/stargazers)
 
-[Download](#download--installation) · [Get Pro on Afdian](https://afdian.com/a/caohunan) · [User Guide](docs/USER_GUIDE.en.md) · [Website](https://flyppttimer.cn/) · [简体中文](README.zh-CN.md)
+[Download](#download--installation) · [Changelog](CHANGELOG.md) · [Get Pro on Afdian](https://afdian.com/a/caohunan) · [User Guide](docs/USER_GUIDE.en.md) · [Website](https://flyppttimer.cn/) · [简体中文](README.zh-CN.md)
 
 </div>
 
 ---
 
-FlyPPTTimer starts timing automatically the moment you launch a slideshow in Microsoft PowerPoint, WPS Presentation, or full-screen PDF. With notch-style overlays, per-deck page-range timing, multi-monitor support, phone/tablet remote control, and conference stage backgrounds, it keeps talks, lectures, defenses, and live events running smoothly on schedule.
+FlyPPTTimer starts timing automatically the moment you launch a slideshow in Microsoft PowerPoint, WPS Presentation, or full-screen PDF. With notch-style overlays, per-deck page-range timing, multi-monitor support, phone/tablet remote control, **LAN remote desktop**, **multi-PC LAN sync**, **conference stage & secondary display control**, and **Enterprise multi-seat / offline licensing**, it keeps talks, lectures, defenses, and large live events running smoothly on schedule.
 
 <p align="center">
   <img src="docs/media/readme/v1.20.2/hero-notch-slideshow.jpg" alt="FlyPPTTimer notch timer overlay during a live PowerPoint presentation" width="100%">
@@ -69,11 +69,14 @@ FlyPPTTimer starts timing automatically the moment you launch a slideshow in Mic
 | :---: | :---: |
 | <img src="docs/media/readme/v1.20.2/appearance-display.png" alt="Appearance and display settings" width="440"> | <img src="docs/media/readme/v1.20.2/hotkeys-startup.png" alt="Hotkeys and window controls" width="440"> |
 
-### 3. Phone/Tablet Remote & Browser Display (Pro)
+### 3. Phone/Tablet Remote, LAN Remote Desktop & Multi-PC Sync (Pro)
 
-- **Scan to Control**: Connect from any phone, tablet, or laptop browser on the same local network—no companion app required.
-- **Widescreen 3-Column Console**: Automatically expands on iPad and desktop browsers into a side-by-side layout combining Timer, Decks, and Venue Stage Control.
-- **Browser Stage Display & LAN Upload**: Turn any browser screen into a full-screen stage timer monitor, and wirelessly send PPT or PDF files straight to the presentation PC.
+- **Scan to Control & Widescreen 3-Column Console**: Connect from any phone, tablet, or laptop browser on the same local network—no companion app required. Automatically expands on iPad and desktop browsers into a side-by-side layout combining Timer, Decks, and Venue Stage Control, with remote timer window positioning, target-screen switching, and slide jump in both edit and slideshow modes.
+- **LAN Remote Desktop (New in v1.21.0)**: Open a standalone browser remote desktop right from the web remote with **Start Viewing / Start Control**, adaptive H.264 / HEVC / JPEG streaming, and monitor switching. Includes pinned PPT shortcut buttons in the top bar (Prev/Next, Start from Beginning/Current, Black Screen, End Show), mobile/tablet trackpad gestures, and automatic pause when backgrounded.
+- **Multi-PC LAN Sync**: Pro PCs on the same LAN automatically discover each other with pairing authorization (Accept / Trust / Reject) and expand into a side-by-side dual-PC console on tablets and desktops.
+- **Browser Stage Display & LAN Upload**: Turn any browser screen into a full-screen stage timer monitor, and wirelessly upload PPT, PDF, or venue media with real-time progress bars.
+
+> Security Notice: LAN Remote Desktop streams over local HTTP and provides full computer input control. Use only on trusted local networks and disable **Allow Remote Desktop** on the host PC when finished.
 
 <p align="center">
   <img src="docs/media/readme/v1.20.2/remote-widescreen.png" alt="Widescreen 3-column browser remote control console" width="92%">
@@ -83,10 +86,11 @@ FlyPPTTimer starts timing automatically the moment you launch a slideshow in Mic
   <img src="docs/media/readme/v1.20.2/remote-control-window.png" alt="Desktop Remote Control window with QR codes and projection modes" width="560">
 </p>
 
-### 4. Conference Stage Control: Backgrounds & Speakers (Pro)
+### 4. Conference Stage Control: Backgrounds, Stage Display & Speakers (Pro)
 
-- **Conference Backgrounds & Warm-Up Video**: Display event backdrops, PDF cover slides, or warm-up videos on the audience screen whenever idle or between talks—no exposed desktop or awkward switching.
-- **Speaker Transitions**: Manage speaker portraits and linked PPT / PDF files for one-click transitions while keeping your active control window focused.
+- **Conference Backgrounds & Looping Warm-Up Video**: Display event backdrops, PDF cover slides, or auto-looping warm-up videos on the audience screen whenever idle or between talks—no exposed desktop or awkward switching.
+- **Stage Display & 3-Zone Slideshow**: Dedicated **Stage Display** alongside Backgrounds and Speakers, all supporting ordered **image slideshows**, **click-to-play**, and List / 2- / 3- / 4-column thumbnail views.
+- **Unified Media Library & Speaker Transitions**: Manage local and wirelessly uploaded images/videos in one bottom Media Library with thumbnails and one-click dispatch; link speaker portraits with PPT / PDF decks for smooth transitions without losing window focus.
 
 | Conference Backgrounds & Audience Preview | Speaker Profiles & Linked Decks |
 | :---: | :---: |
@@ -101,31 +105,35 @@ FlyPPTTimer starts timing automatically the moment you launch a slideshow in Mic
   <img src="docs/media/readme/v1.20.2/scenarios.png" alt="Scenario presets" width="480">
 </p>
 
-## Free vs. Pro
+## Free, Pro & Enterprise
 
-Core presentation timing features are **free forever** for personal talks, classes, and defenses. Pro adds remote control and live conference stage management, with a built-in **7-day full-feature trial**.
+Core presentation timing features are **free forever** for personal talks, classes, and defenses. **Pro** adds remote control, LAN remote desktop, multi-PC sync, and live conference stage management with a built-in **7-day full-feature trial**. **Enterprise** adds centralized multi-seat management and offline activation for organizations and air-gapped venues.
 
-| Feature | Free | Pro |
-| --- | :---: | :---: |
-| Auto timing for PowerPoint, WPS & full-screen PDF | ✅ | ✅ |
-| Per-deck duration rules & page-range timing | ✅ | ✅ |
-| Countdown / count-up / unlimited modes & multi-stage alerts | ✅ | ✅ |
-| Themes, Notch overlay, multi-screen & hotkeys | ✅ | ✅ |
-| Scenario presets & presentation pacing reports | ✅ | ✅ |
-| Phone / tablet browser remote & LAN file upload | — | ✅ |
-| Full-screen Browser Timer Display (stage confidence monitor) | — | ✅ |
-| Conference backgrounds, warm-up video & speaker transitions | — | ✅ |
-| Quick projection mode switching & widescreen control console | — | ✅ |
+| Feature | Free | Pro | Enterprise |
+| --- | :---: | :---: | :---: |
+| Auto timing for PowerPoint, WPS & full-screen PDF | ✅ | ✅ | ✅ |
+| Per-deck duration rules & page-range timing | ✅ | ✅ | ✅ |
+| Countdown / count-up / unlimited modes & multi-stage alerts | ✅ | ✅ | ✅ |
+| Themes, Notch overlay, multi-screen & hotkeys | ✅ | ✅ | ✅ |
+| Scenario presets & presentation pacing reports | ✅ | ✅ | ✅ |
+| Phone / tablet browser remote & LAN file upload | — | ✅ | ✅ |
+| LAN Remote Desktop (view / control / adaptive quality) | — | ✅ | ✅ |
+| Multi-PC LAN sync (auto discovery & dual-PC console) | — | ✅ | ✅ |
+| Full-screen Browser Timer Display (stage confidence monitor) | — | ✅ | ✅ |
+| Conference backgrounds, warm-up video, Stage Display & speakers | — | ✅ | ✅ |
+| Centralized multi-seat sub-keys, seat recovery & offline activation | — | — | ✅ |
 
-### Get Pro
+### Get Pro or Enterprise
 
-Purchase directly on **[Afdian · FlyPPTTimer](https://afdian.com/a/caohunan)**:
+**Personal Pro**: Purchase directly on **[Afdian · FlyPPTTimer](https://afdian.com/a/caohunan)**:
 
 - **3 Months**: ¥5 CNY
 - **1 Year**: ¥10 CNY
 - **Lifetime**: ¥20 CNY
 
 > **Instant Auto-Activation**: Clicking **Purchase** inside the app opens Afdian checkout and activates Pro automatically within **2–3 seconds** after payment. You can also deactivate a device anytime inside the app to transfer your license to another PC. Legacy manual activation keys remain supported.
+
+**Enterprise / Volume Licensing**: Issue online sub-keys and device-bound offline sub-keys from a management PC for conference venues, campuses, and offline rooms. Send your **seat count and license duration** to `caohunan@foxmail.com`.
 
 ## FAQ
 
