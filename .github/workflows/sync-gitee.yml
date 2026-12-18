@@ -26,7 +26,7 @@ jobs:
   sync:
     if: github.event_name == 'workflow_dispatch' || (!github.event.release.draft && !github.event.release.prerelease)
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - name: Checkout public repository
         uses: actions/checkout@v4
@@ -152,15 +152,16 @@ jobs:
               if path.name in existing_files:
                   print(f"Deleting previous Gitee asset {path.name} (id={existing_files[path.name]})")
                   api("DELETE", f"/releases/{release_id}/attach_files/{existing_files[path.name]}")
-              print(f"Uploading {path.name} ({path.stat().st_size} bytes) to Gitee release {release_id}...")
+              print(f"Uploading {path.name} ({path.stat().st_size} bytes) to Gitee release {release_id}...", flush=True)
               subprocess.run([
                   "curl", "-fsS", "--http1.1",
-                  "--connect-timeout", "30", "--max-time", "300",
+                  "-H", "Expect:",
+                  "--connect-timeout", "30", "--max-time", "240",
                   "--retry", "3", "--retry-delay", "5",
                   "-X", "POST",
                   f"{base}/releases/{release_id}/attach_files",
                   "-F", f"access_token={token}",
                   "-F", f"file=@{path}"
               ], check=True)
-              print(f"Uploaded {path.name}")
+              print(f"Uploaded {path.name}", flush=True)
           PY
