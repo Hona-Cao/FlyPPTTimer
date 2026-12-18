@@ -1,0 +1,149 @@
+name: Sync Release to Gitee
+
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to sync (leave empty for latest stable)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-gitee-release
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.event_name == 'workflow_dispatch' || (!github.event.release.draft && !github.event.release.prerelease)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout public repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Verify GITEE_TOKEN secret
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+        run: |
+          if [ -z "$GITEE_TOKEN" ]; then
+            echo "::error::Missing GITEE_TOKEN secret in Hona-Cao/FlyPPTTimer repository settings."
+            exit 1
+          fi
+
+      - name: Resolve target release tag
+        id: rel
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          if [ "${{ github.event_name }}" = "release" ]; then
+            TAG="${{ github.event.release.tag_name }}"
+          elif [ -n "$INPUT_TAG" ]; then
+            TAG="$INPUT_TAG"
+          else
+            TAG=$(gh api repos/Hona-Cao/FlyPPTTimer/releases/latest --jq .tag_name)
+          fi
+          echo "Resolved tag: $TAG"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      - name: Sync public branch and tag to Gitee
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          TAG: ${{ steps.rel.outputs.tag }}
+        run: |
+          git remote add gitee "https://oauth2:${GITEE_TOKEN}@gitee.com/hona-cao/fly-ppttimer.git"
+          git push gitee HEAD:refs/heads/main --force-with-lease || git push gitee HEAD:refs/heads/main
+          git fetch origin "refs/tags/${TAG}:refs/tags/${TAG}" --force
+          git push gitee "refs/tags/${TAG}" --force
+
+      - name: Download GitHub Release metadata and assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.rel.outputs.tag }}
+        run: |
+          mkdir -p /tmp/release-assets
+          gh api "repos/Hona-Cao/FlyPPTTimer/releases/tags/${TAG}" > /tmp/release.json
+          gh release download "$TAG" -R Hona-Cao/FlyPPTTimer -D /tmp/release-assets --clobber
+          ls -lh /tmp/release-assets
+
+      - name: Create or update Gitee Release and upload assets
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          TAG: ${{ steps.rel.outputs.tag }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.error, urllib.parse, urllib.request
+          from pathlib import Path
+
+          token = os.environ["GITEE_TOKEN"]
+          tag = os.environ["TAG"]
+          owner, repo = "hona-cao", "fly-ppttimer"
+          base = f"https://gitee.com/api/v5/repos/{owner}/{repo}"
+          rel = json.loads(Path("/tmp/release.json").read_text(encoding="utf-8"))
+          name = rel.get("name") or f"FlyPPTTimer {tag}"
+          body = rel.get("body") or f"FlyPPTTimer {tag}"
+
+          def api(method, path, payload=None):
+              url = f"{base}{path}"
+              sep = "&" if "?" in url else "?"
+              url = f"{url}{sep}access_token={urllib.parse.quote(token)}"
+              data = None
+              headers = {"User-Agent": "FlyPPTTimer-Sync"}
+              if payload is not None:
+                  data = json.dumps(payload).encode("utf-8")
+                  headers["Content-Type"] = "application/json"
+              req = urllib.request.Request(url, data=data, headers=headers, method=method)
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  raw = r.read()
+                  return json.loads(raw.decode("utf-8")) if raw else {}
+
+          release_id = None
+          try:
+              existing = api("GET", f"/releases/tags/{urllib.parse.quote(tag)}")
+              release_id = existing["id"]
+              print(f"Updating existing Gitee release id={release_id} for {tag}")
+              api("PATCH", f"/releases/{release_id}", {
+                  "tag_name": tag,
+                  "name": name,
+                  "body": body,
+                  "prerelease": False
+              })
+          except urllib.error.HTTPError as e:
+              if e.code != 404:
+                  raise
+              print(f"Creating new Gitee release for {tag}")
+              created = api("POST", "/releases", {
+                  "tag_name": tag,
+                  "name": name,
+                  "body": body,
+                  "prerelease": False,
+                  "target_commitish": "main"
+              })
+              release_id = created["id"]
+
+          attach_list = api("GET", f"/releases/{release_id}/attach_files")
+          existing_files = {item["name"]: item["id"] for item in attach_list if isinstance(item, dict)}
+
+          for path in sorted(Path("/tmp/release-assets").glob("*")):
+              if not path.is_file():
+                  continue
+              if path.name in existing_files:
+                  print(f"Deleting previous Gitee asset {path.name} (id={existing_files[path.name]})")
+                  api("DELETE", f"/releases/{release_id}/attach_files/{existing_files[path.name]}")
+              print(f"Uploading {path.name} ({path.stat().st_size} bytes) to Gitee release {release_id}...")
+              subprocess.run([
+                  "curl", "-fsS", "-X", "POST",
+                  f"{base}/releases/{release_id}/attach_files",
+                  "-F", f"access_token={token}",
+                  "-F", f"file=@{path}"
+              ], check=True)
+              print(f"Uploaded {path.name}")
+          PY
