@@ -9,6 +9,11 @@ on:
         description: 'Release tag to sync (leave empty for latest stable)'
         required: false
         default: ''
+      recreate:
+        description: 'Delete and recreate the Gitee release so it becomes Latest'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read
@@ -78,6 +83,7 @@ jobs:
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
           TAG: ${{ steps.rel.outputs.tag }}
+          RECREATE: ${{ inputs.recreate }}
         run: |
           python3 - <<'PY'
           import json, os, subprocess, urllib.error, urllib.parse, urllib.request
@@ -112,6 +118,11 @@ jobs:
           except urllib.error.HTTPError as e:
               if e.code != 404:
                   raise
+          recreate = os.environ.get("RECREATE", "").lower() == "true"
+          if isinstance(existing, dict) and existing.get("id") and recreate:
+              print(f"Deleting existing Gitee release id={existing['id']} for {tag} to recreate as latest")
+              api("DELETE", f"/releases/{existing['id']}")
+              existing = None
           if isinstance(existing, dict) and existing.get("id"):
               release_id = existing["id"]
               print(f"Updating existing Gitee release id={release_id} for {tag}")
