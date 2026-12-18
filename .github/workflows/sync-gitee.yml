@@ -143,7 +143,10 @@ jobs:
                   api("DELETE", f"/releases/{release_id}/attach_files/{existing_files[path.name]}")
               print(f"Uploading {path.name} ({path.stat().st_size} bytes) to Gitee release {release_id}...")
               subprocess.run([
-                  "curl", "-fsS", "-X", "POST",
+                  "curl", "-fsS", "--http1.1",
+                  "--connect-timeout", "30", "--max-time", "300",
+                  "--retry", "3", "--retry-delay", "5",
+                  "-X", "POST",
                   f"{base}/releases/{release_id}/attach_files",
                   "-F", f"access_token={token}",
                   "-F", f"file=@{path}"
