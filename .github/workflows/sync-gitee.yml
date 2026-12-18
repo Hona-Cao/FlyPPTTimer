@@ -106,8 +106,13 @@ jobs:
                   return json.loads(raw.decode("utf-8")) if raw else {}
 
           release_id = None
+          existing = None
           try:
               existing = api("GET", f"/releases/tags/{urllib.parse.quote(tag)}")
+          except urllib.error.HTTPError as e:
+              if e.code != 404:
+                  raise
+          if isinstance(existing, dict) and existing.get("id"):
               release_id = existing["id"]
               print(f"Updating existing Gitee release id={release_id} for {tag}")
               api("PATCH", f"/releases/{release_id}", {
@@ -116,9 +121,7 @@ jobs:
                   "body": body,
                   "prerelease": False
               })
-          except urllib.error.HTTPError as e:
-              if e.code != 404:
-                  raise
+          else:
               print(f"Creating new Gitee release for {tag}")
               created = api("POST", "/releases", {
                   "tag_name": tag,
