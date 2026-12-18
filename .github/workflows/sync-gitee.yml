@@ -86,7 +86,7 @@ jobs:
           RECREATE: ${{ inputs.recreate }}
         run: |
           python3 - <<'PY'
-          import json, os, subprocess, urllib.error, urllib.parse, urllib.request
+          import json, os, subprocess, time, urllib.error, urllib.parse, urllib.request
           from pathlib import Path
 
           token = os.environ["GITEE_TOKEN"]
@@ -106,10 +106,19 @@ jobs:
               if payload is not None:
                   data = json.dumps(payload).encode("utf-8")
                   headers["Content-Type"] = "application/json"
-              req = urllib.request.Request(url, data=data, headers=headers, method=method)
-              with urllib.request.urlopen(req, timeout=60) as r:
-                  raw = r.read()
-                  return json.loads(raw.decode("utf-8")) if raw else {}
+              for attempt in range(4):
+                  try:
+                      req = urllib.request.Request(url, data=data, headers=headers, method=method)
+                      with urllib.request.urlopen(req, timeout=60) as r:
+                          raw = r.read()
+                          return json.loads(raw.decode("utf-8")) if raw else {}
+                  except urllib.error.HTTPError:
+                      raise
+                  except Exception as exc:
+                      if attempt == 3:
+                          raise
+                      print(f"Transient Gitee API error ({method} {path}): {exc}; retrying...", flush=True)
+                      time.sleep(5)
 
           release_id = None
           existing = None
