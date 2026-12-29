@@ -2,166 +2,151 @@
 
 # FlyPPTTimer
 
-**专为演讲、答辩、教学与会议现场打造的 Windows PPT / PDF 放映计时与会场播控工具**
+**Windows 演讲计时与会场播控**
 
-[![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D6?style=flat-square&logo=windows)](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)
-[![Release](https://img.shields.io/github/v/release/Hona-Cao/FlyPPTTimer?style=flat-square&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC)](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)
-[![Afdian](https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E8%B4%AD%E4%B9%B0%E9%AB%98%E7%BA%A7%E7%89%88-946CE6?style=flat-square)](https://afdian.com/a/caohunan)
-[![Stars](https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat-square)](https://github.com/Hona-Cao/FlyPPTTimer/stargazers)
+<a href="https://github.com/Hona-Cao/FlyPPTTimer/releases/latest"><img alt="Windows 10 / 11 x64" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20%28x64%29-0078D6?style=flat-square"></a>
+<a href="https://github.com/Hona-Cao/FlyPPTTimer/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/Hona-Cao/FlyPPTTimer?style=flat-square&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC"></a>
+<a href="https://flyppttimer.cn/"><img alt="官方网站" src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-flyppttimer.cn-087F78?style=flat-square"></a>
+<a href="https://afdian.com/a/caohunan"><img alt="爱发电" src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-FlyPPTTimer-946CE6?style=flat-square"></a>
+<a href="https://github.com/Hona-Cao/FlyPPTTimer/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat-square&label=Stars"></a>
 
-[下载最新版](#下载与安装) · [更新日志](CHANGELOG.md) · [爱发电购买高级版](https://afdian.com/a/caohunan) · [使用教程](docs/USER_GUIDE.zh-CN.md) · [官方网站](https://flyppttimer.cn/) · [English](README.md)
+[**下载最新版**](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9P57R5FH5JNC) · [官网](https://flyppttimer.cn/)<br>[使用教程](docs/USER_GUIDE.zh-CN.md) · [更新日志](CHANGELOG.md) · [English](README.md)
 
 </div>
 
----
-
-打开 PowerPoint、WPS 演示或全屏 PDF 开始放映时自动计时，支持刘海屏外观、页码范围计时、多屏显示、手机远程遥控、**局域网远程桌面**、**多机局域网联控**与**会场背景 / 副屏 / 讲者播控**，并面向机构提供**企业版多设备与离线授权**，让演讲控时和大型会议现场衔接更省心。
-
 <p align="center">
-  <img src="docs/media/readme/v1.20.2/hero-notch-slideshow.jpg" alt="FlyPPTTimer 刘海屏计时器在 PPT 放映中的实际效果" width="100%">
+  <a href="docs/media/showcase/zh-CN/01.webp"><img src="docs/media/showcase/zh-CN/01.webp" width="100%" alt="演讲现场的悬浮倒计时与手机遥控页"></a>
 </p>
 
-## 16 分钟快速上手视频
+用 PowerPoint、WPS 演示或全屏 PDF 作报告时，讲者能看到剩余时间、当前页码和本页用时。坐在台下的主持人可以用手机翻页、调整时间，会务人员可以在电脑上管理文稿、监看演示桌面、切换会场画面。
+
+## 第一次使用
+
+1. **选择版本。** Windows 10 / 11 64 位电脑可从 [GitHub 下载最新版](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest) 或使用 [国内镜像](https://gitee.com/hona-cao/fly-ppttimer/releases)。临时借用电脑选 Portable，解压后运行；固定讲台电脑选 Setup，解压后按向导安装。
+2. **设好时间。** 例如答辩限时 8 分钟，在“时长设置”中填入 8 分钟，选择倒计时。想看已经讲了多久就用正计时，没有结束时间就用无限计时。
+3. **试放一页。** 打开已安装的演示软件，进入放映。确认计时窗出现在预期的屏幕上，再试一次翻页和结束放映。
+
+[观看 16 分钟入门视频](https://www.bilibili.com/video/BV1jzyszfEAa/) · [完整图文指南](docs/USER_GUIDE.zh-CN.md) · [历史版本](https://github.com/Hona-Cao/FlyPPTTimer/releases)
+
+## 放映开始，计时器跟着走
+
+在“放映联动”中设置放映开始时是否自动计时、退出时是否重置。误按 Esc 后还要接着讲，可以设置意外退出保护，留出重新进入放映的时间。若其他全屏软件干扰识别，可把相应程序加入禁用列表。
 
 <p align="center">
-  <a href="https://www.bilibili.com/video/BV1jzyszfEAa/" target="_blank">
-    <img src="docs/media/readme/quick-start-video-BV1jzyszfEAa.jpg" alt="16 分钟快速了解 FlyPPTTimer 视频教程" width="760">
-  </a>
+  <a href="docs/media/showcase/zh-CN/02.webp"><img src="docs/media/showcase/zh-CN/02.webp" width="100%" alt="按文稿设置放映时长"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.bilibili.com/video/BV1jzyszfEAa/"><strong>▶ 在哔哩哔哩观看：16 分钟快速了解 FlyPPTTimer</strong></a>
-</p>
+## 选对模式，中途切出也不用重新计时
 
-## 下载与安装
-
-- **GitHub 下载**：[Releases 最新版](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)（更新日志见 [全部版本](https://github.com/Hona-Cao/FlyPPTTimer/releases)）
-- **Gitee 国内镜像**：[Gitee Releases](https://gitee.com/hona-cao/fly-ppttimer/releases)
-- **官方网站**：[flyppttimer.cn](https://flyppttimer.cn/)
-
-| 版本类型 | 适用场景 | 说明 |
+| 现场情况 | 计时模式 | 实际效果 |
 | --- | --- | --- |
-| **便携版**（`portable-win-x64.zip`） | 会议 U 盘、临时演讲电脑、免管理员权限 | 解压即用，配置保存在程序目录中 |
-| **安装版**（`setup-win-x64.zip`） | 个人常用电脑、固定会议室/讲台电脑 | 带安装向导，支持开始菜单快捷方式与开机自启 |
+| 每人限时 8 分钟，轮流放映 | **自动** | 按放映联动设置启动和重置计时 |
+| 讲到一半要演示软件或浏览网页 | **连续** | 离开放映仍继续计时，回到原稿接着讲，放映另一份文稿时重新计时 |
+| 先介绍嘉宾，主持人发令后才计时 | **手动** | 由你按下开始、暂停、继续或停止，切换文稿不会自动起表 |
 
-> 系统要求：Windows 10 / 11（64 位）。
-
-## 核心功能
-
-### 1. 自动放映计时与页码范围计时
-
-- **放映联动**：支持 Microsoft PowerPoint、WPS 演示与全屏 PDF，进入放映自动开始，退出放映自动停止或重置；支持设置防误退缓冲时间与黑名单（指定文稿不触发计时）。
-- **多种计时模式**：支持倒计时、正计时与无限计时；支持按文稿名称单独设定时长。
-- **页码范围计时**：同一份 PPT 或 PDF 内可按页码区间分段计时（如不同汇报人合并在同一份文稿中），切入指定页码自动开始或重置计时。
-- **多阶段提醒**：支持声音、闪烁与颜色变化提醒，以及简单模式 / 自定义多节点提醒规则。
-
-| 时长设置与页码范围计时 | 放映联动与提醒设置 |
-| :---: | :---: |
-| <img src="docs/media/readme/v1.20.2/timer-page-range.png" alt="时长设置与页码范围计时" width="440"> | <img src="docs/media/readme/v1.20.2/reminders-behavior.png" alt="放映联动与提醒设置" width="440"> |
-
-### 2. 多屏外观、刘海屏与快捷操作
-
-- **丰富外观**：内置多种配色主题、字体字号与窗口布局，支持贴边**刘海屏**样式与单行精简显示，不遮挡幻灯片正文。
-- **多屏独立显示**：演讲台主屏与观众大屏分别显示，支持开启独立计时大屏、逐页显示控制与多显示器记忆位置。
-- **快捷键与触控白板优化**：支持全局快捷键（开始/暂停、重置、加减时间、显隐窗口）、悬浮窗单击/双击自定义交互，以及开机自启。
-
-| 外观、主题与刘海屏设置 | 快捷键、窗口操作与开机自启 |
-| :---: | :---: |
-| <img src="docs/media/readme/v1.20.2/appearance-display.png" alt="外观与显示设置" width="440"> | <img src="docs/media/readme/v1.20.2/hotkeys-startup.png" alt="快捷键与窗口设置" width="440"> |
-
-### 3. 手机远程遥控、局域网远程桌面与多机联控（高级版）
-
-- **扫码即控与宽屏三列工作台**：局域网内用手机、平板或另一台电脑的浏览器扫码即可连接，无需安装任何客户端；在 iPad 或电脑浏览器中自动展开为「计时控制 + 演示文稿 + 会场播控」三列同屏布局，支持远程调节计时器窗口位置、切换放映屏幕与编辑/放映双状态页码跳转。
-- **局域网远程桌面（v1.21.0 新增）**：可从遥控网页一键打开独立远程桌面，支持「启动观看 / 发起控制」、H.264 / HEVC / JPEG 自适应画质与显示器切换；顶栏常驻 PPT 快捷操作（翻页、从头/当前页放映、黑屏、退出放映），手机与平板支持触控板手势，切到后台自动暂停传输。
-- **多机局域网联控**：同一局域网内多台开启高级版的电脑可自动发现并授权配对（支持接受/信任/拒绝），在平板或电脑端以全宽双机平铺控台协同操作，适合主备双机、多屏会场统一调度。
-- **浏览器大屏与无线传文件**：支持将全屏计时画面投放到任意浏览器设备（如讲台前返显平板），也支持局域网扫码上传 PPT / PDF 及会场素材并实时显示上传进度。
-
-> 安全提示：局域网远程桌面通过局域网 HTTP 传输且操控权限覆盖整台电脑，请仅在可信内网使用，用完后可在电脑端关闭「允许远程桌面」。
+全局计时模式在电脑和遥控页之间同步。某位讲者有特殊安排时，在文稿列表中为该文件单独指定模式，其他文稿仍沿用各自的设置。
 
 <p align="center">
-  <img src="docs/media/readme/v1.20.2/remote-widescreen.png" alt="宽屏浏览器三列远程遥控工作台" width="92%">
+  <a href="docs/media/showcase/zh-CN/03.webp"><img src="docs/media/showcase/zh-CN/03.webp" width="100%" alt="自动、连续与手动计时的适用场景"></a>
 </p>
+
+## 把提醒留到讲者需要的时候
+
+例如报告共 15 分钟，在还剩 3 分钟时播放提示音，最后 30 秒让计时窗闪烁。可以分别设置各个提醒点、提示音或语音，遥控页的进度条会标出提醒位置。到时后是否继续计时、超时文字和背景用什么颜色，都可以提前设好。
 
 <p align="center">
-  <img src="docs/media/readme/v1.20.2/remote-control-window.png" alt="桌面端远程控制与投影模式快捷切换" width="560">
+  <a href="docs/media/showcase/zh-CN/04.webp"><img src="docs/media/showcase/zh-CN/04.webp" width="100%" alt="设置闪烁和语音提醒"></a>
 </p>
 
-### 4. 会场播控：会议背景、会场副屏与讲者切换（高级版）
+## 决定计时窗放在哪块屏幕
 
-- **会议背景与暖场视频**：在空闲或两场汇报间隙，自动在观众大屏显示会议主视觉图片、PDF 页面或自动循环的暖场视频，告别尴尬的电脑桌面与切换画面。
-- **会场副屏与三区域图片轮播**：新增独立「会场副屏」，与会议背景、讲者介绍共同支持**图片轮播**、**点击即放映**、列表与 2/3/4 列缩略图视图。
-- **统一素材库与讲者衔接**：底部统一「素材库」集中管理本地与无线上传的图片/视频缩略图，可一键分发至会议背景、讲者介绍或会场副屏；为每位讲者配置照片介绍与关联 PPT / PDF，一键平滑转场并保留原窗口焦点。
+在扩展屏幕下，只勾选讲台屏幕，讲者就能看时间，观众屏幕仍显示完整文稿。需要全场一起看时间时，可以选择全部屏幕，也可以打开独立计时大屏。
 
-| 会议背景与观众屏预览 | 讲者设置与关联文稿 |
-| :---: | :---: |
-| <img src="docs/media/readme/v1.20.2/venue-backgrounds.png" alt="会议背景设置" width="440"> | <img src="docs/media/readme/v1.20.2/speakers-settings.png" alt="讲者设置" width="440"> |
-
-### 5. 情景模式与演示复盘
-
-- **情景模式**：将不同场景（如学术会议、毕业答辩、课堂教学）的时长、外观、提醒与会场配置保存为独立预设，一键切换。
-- **演示复盘**：自动记录每场放映与每一页的停留时长，支持导出复盘报告，方便赛前排练和会后整理。
+- **避开正文**　选择窗口锚点和偏移，或用贴边的刘海屏样式。单行布局可以把时间、逐页用时和页码放在一起。
+- **看清数字**　按投影环境调整字体、配色和透明度。电脑计时窗隐藏页码和逐页用时后，遥控页仍可查看识别到的页码和本页用时。
+- **重复使用**　把课堂、答辩和会场的配置分别保存为情景模式。常用的计时操作也能绑定快捷键。
 
 <p align="center">
-  <img src="docs/media/readme/v1.20.2/scenarios.png" alt="情景模式预设" width="480">
+  <a href="docs/media/showcase/zh-CN/05.webp"><img src="docs/media/showcase/zh-CN/05.webp" width="100%" alt="单行计时窗与外观设置"></a>
 </p>
 
-## 免费版、高级版与企业版
+## 手机翻页，平板控场
 
-基础演讲计时功能**永久免费**，满足绝大多数个人演讲、答辩与课堂使用；**高级版**面向会议场控、大型活动与远程遥控需求，内置 **7 天完整功能试用**；**企业版**面向高校、医院、会务团队与内网机房，提供多设备集中授权管理与离线激活。
+电脑和控制设备接入同一可信局域网。打开电脑端的“远程控制”，启动服务，用手机扫描“手机遥控”二维码。平板或另一台电脑也可以用浏览器打开控制链接。
+
+手机上左右滑动切换计时、演示和会场页面。可以从头或从当前页放映，上一页、下一页、跳转到指定页，临时黑屏或结束放映。讲者需要多一点时间时，可直接增加 30 秒或 1 分钟。
+
+只需要给讲者看时间时，使用“浏览器大屏”的只读链接。控制链接和二维码请只交给工作人员。
+
+<p align="center">
+  <a href="docs/media/showcase/zh-CN/06.webp"><img src="docs/media/showcase/zh-CN/06.webp" width="100%" alt="手机端计时与翻页界面"></a>
+</p>
+
+## 在控台处理演示电脑上的弹窗
+
+启用远程桌面后，可以把监看画面放进遥控工作区，也可以在新标签页全屏查看。选择要看的屏幕，按网络状况调整分辨率和帧率，或交给自动模式处理。
+
+多台设备可以同时看画面。需要关闭弹窗、切换窗口或输入文字时，点击“发起控制”。同一时间只有一台设备能操作，当前操作者释放或断开后，其他人才能接手。电脑可用键鼠，手机和平板可用触控板手势。
+
+<p align="center">
+  <a href="docs/media/showcase/zh-CN/07.webp"><img src="docs/media/showcase/zh-CN/07.webp" width="100%" alt="浏览器内监看演示电脑并发起操控"></a>
+</p>
+
+## 多位讲者共用一台电脑
+
+会前按出场顺序添加 PPT 和 PDF，搜索文件名、筛选格式、调整顺序，或隐藏暂时不用的文稿。每份文稿可以单独开关计时、设置时长和模式。
+
+**共用一份文稿时**，可以给不同页码范围分配时长。例如前 10 页由第一位讲者汇报，第二位从第 11 页开始，进入新范围时按对应规则计时。
+
+**临时换稿时**，从当前设备选择文件，经过局域网发送到演示电脑。如果文件已经在演示电脑上，开启文件浏览权限后从“被控电脑”直接选择，省去重复上传。素材库支持多选，按用途把文件加入相应列表。
+
+<p align="center">
+  <a href="docs/media/showcase/zh-CN/08.webp"><img src="docs/media/showcase/zh-CN/08.webp" width="100%" alt="在遥控端调整文稿出场顺序"></a>
+</p>
+
+## 从开场画面切到讲者，再切回会场
+
+- **会议背景**　会前播放暖场视频或主视觉，放映结束后按设置恢复背景。
+- **讲者介绍**　添加讲者照片并关联文稿，按出场顺序管理。需要先确认素材时，关闭“点击即放映”，选中后再播放。
+- **图片轮播**　按播放顺序点选图片，缩略图上的序号对应实际顺序。确认后选择间隔并开始轮播。
+- **会场副屏**　在同一局域网的另一台设备上打开副屏链接，将画面投影到会场副屏。这里可以展示素材，与只显示时间的浏览器大屏分开使用。
+
+<p align="center">
+  <a href="docs/media/showcase/zh-CN/09.webp"><img src="docs/media/showcase/zh-CN/09.webp" width="100%" alt="按选定顺序轮播会议背景"></a>
+</p>
+
+## 同时照看主会场与分会场
+
+在同一局域网内发现并配对演示电脑，通过顶部设备标签切换，也可以单独打开某个会场。切换前先核对设备名称，避免给错误的会场翻页。
+
+进入“编辑布局”，把计时、监看、文稿和会场模块拖到顺手的位置。模块可停靠、组合成标签或悬浮。平板上长按模块内容区即可移动，拖动分隔线可调整大小。完成编辑后，模块内的按钮恢复可用。
+
+<p align="center">
+  <a href="docs/media/showcase/zh-CN/10.webp"><img src="docs/media/showcase/zh-CN/10.webp" width="100%" alt="通过设备标签切换主会场与分会场"></a>
+</p>
+
+## 排练与复盘
+
+排练后查看总用时和每页停留时间，找到需要精简的部分。保存排练基准后，可以比较后续演讲的进度，也可以导出报告供团队复盘。
+
+## 帮助与反馈
+
+- [使用指南](docs/USER_GUIDE.zh-CN.md) · [提交问题或建议](https://github.com/Hona-Cao/FlyPPTTimer/issues) · [支持作者](https://afdian.com/a/caohunan) · [Star 历史](https://star-history.com/#Hona-Cao/FlyPPTTimer&Date)
+- [作者邮箱](mailto:caohunan@foxmail.com) · QQ 交流群 **1019155045**
+- [许可说明](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md) · [商标说明](TRADEMARKS.md)
+
+## 版本对比
 
 | 功能 | 免费版 | 高级版 | 企业版 |
 | --- | :---: | :---: | :---: |
-| PPT / WPS / PDF 自动放映计时 | ✅ | ✅ | ✅ |
-| 单文稿时长规则与页码范围计时 | ✅ | ✅ | ✅ |
-| 倒计时 / 正计时 / 无限计时与多阶段提醒 | ✅ | ✅ | ✅ |
-| 外观主题、刘海屏样式、多屏显示与快捷操作 | ✅ | ✅ | ✅ |
-| 情景模式与演示复盘 | ✅ | ✅ | ✅ |
-| 手机 / 平板浏览器远程遥控与无线传文件 | — | ✅ | ✅ |
-| 局域网远程桌面（观看 / 接管控制 / 自适应画质） | — | ✅ | ✅ |
-| 多机局域网联控（自动发现与双机平铺控台） | — | ✅ | ✅ |
-| 浏览器全屏计时大屏（返显屏） | — | ✅ | ✅ |
-| 会议背景、暖场视频、会场副屏与讲者一键切换 | — | ✅ | ✅ |
-| 母管理电脑多设备子码签发、名额回收与离线激活 | — | — | ✅ |
-
-### 获取高级版与企业版
-
-**个人高级版**：前往 **[爱发电 · FlyPPTTimer 主页](https://afdian.com/a/caohunan)** 即可直接购买：
-
-- **3 个月**：¥5
-- **1 年**：¥10
-- **永久授权**：¥20
-
-> **自动激活说明**：在软件内点击「立即购买」跳转至爱发电完成付款后，**2–3 秒内自动激活**，无需手动等待发货；支持随时在软件内**自助取消激活**，方便更换电脑或转移设备。老版本手动激活码同样继续支持。
-
-**企业版 / 批量采购**：支持母管理电脑集中签发在线子码与设备专用离线子码，适合无外网环境与多台会议室电脑统一部署。如需采购，请将**设备数量与授权期限**发送至 `caohunan@foxmail.com`。
-
-## 常见问题
-
-**为什么点击下载或首次运行时 Windows Defender 会提示？**  
-软件为个人独立开发，未购买商业代码签名证书，部分安全软件或 SmartScreen 可能会出现未知发布者提示。请务必仅从本仓库 [GitHub Releases](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)、[Gitee Releases](https://gitee.com/hona-cao/fly-ppttimer/releases) 或官网下载。
-
-**支持哪些演示软件？**  
-支持 Microsoft PowerPoint、WPS 演示，以及常见浏览器/阅读器的全屏 PDF 放映。
-
-**手机远程控制需要联网吗？**  
-不需要外网，只要电脑与手机/平板连接在同一个局域网（或手机热点）下即可使用。
-
-**更多详细配置说明在哪里看？**  
-请查看完整图文教程：[用户使用指南](docs/USER_GUIDE.zh-CN.md)。
-
-## 反馈与交流
-
-- **问题反馈 / 功能建议**：[GitHub Issues](https://github.com/Hona-Cao/FlyPPTTimer/issues)
-- **作者邮箱**：`caohunan@foxmail.com`
-- **QQ 反馈交流群**：`1019155045`
-- **许可说明**：本仓库发布的文件与文档请见 [LICENSE](LICENSE) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
-
-## Star History
-
-<a href="https://star-history.com/#Hona-Cao/FlyPPTTimer&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Hona-Cao/FlyPPTTimer&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Hona-Cao/FlyPPTTimer&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Hona-Cao/FlyPPTTimer&type=Date" />
- </picture>
-</a>
+| 三种计时模式、文稿规则与页码范围计时 | ✓ | ✓ | ✓ |
+| 自定义外观、多屏计时窗、快捷键 | ✓ | ✓ | ✓ |
+| 提示音、闪烁、基础复盘 | ✓ | ✓ | ✓ |
+| 情景模式 | 1 个 | 最多 8 个 | 最多 8 个 |
+| 多点提醒、自定义语音、排练进度对比 | — | ✓ | ✓ |
+| 手机遥控、文件传输、浏览器计时大屏 | — | ✓ | ✓ |
+| 远程桌面、多机联控、会场播控与副屏 | — | ✓ | ✓ |
+| 子码签发、名额回收、设备离线激活 | — | — | ✓ |
+| 获取方式 | 长期免费 | [爱发电](https://afdian.com/a/caohunan) · 可试用 7 天 | [联系作者](mailto:caohunan@foxmail.com) |
+| 激活方式 | 无需激活 | 应用内发起购买后自动激活，或输入激活码；换机前可自助取消激活 | 管理员签发在线或离线子码 |
+| 授权期限 | 不限 | 3 个月 ¥5 / 1 年 ¥10 / 永久 ¥20 | 按设备数量与期限洽询 |

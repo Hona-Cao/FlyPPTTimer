@@ -2,166 +2,151 @@
 
 # FlyPPTTimer
 
-**A Windows presentation timer and live stage control tool for PowerPoint, WPS Presentation, and full-screen PDFs**
+**Presentation timing and show control for Windows**
 
-[![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D6?style=flat-square&logo=windows)](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)
-[![Release](https://img.shields.io/github/v/release/Hona-Cao/FlyPPTTimer?style=flat-square&label=Latest)](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest)
-[![Afdian](https://img.shields.io/badge/Afdian-Get%20Pro-946CE6?style=flat-square)](https://afdian.com/a/caohunan)
-[![Stars](https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat-square)](https://github.com/Hona-Cao/FlyPPTTimer/stargazers)
+<a href="https://github.com/Hona-Cao/FlyPPTTimer/releases/latest"><img alt="Windows 10 / 11 x64" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20%28x64%29-0078D6?style=flat-square"></a>
+<a href="https://github.com/Hona-Cao/FlyPPTTimer/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Hona-Cao/FlyPPTTimer?style=flat-square&label=Latest"></a>
+<a href="https://flyppttimer.cn/"><img alt="Website" src="https://img.shields.io/badge/Website-flyppttimer.cn-087F78?style=flat-square"></a>
+<a href="https://afdian.com/a/caohunan"><img alt="Afdian" src="https://img.shields.io/badge/Afdian-FlyPPTTimer-946CE6?style=flat-square"></a>
+<a href="https://github.com/Hona-Cao/FlyPPTTimer/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat-square&label=Stars"></a>
 
-[Download](#download--installation) · [Changelog](CHANGELOG.md) · [Get Pro on Afdian](https://afdian.com/a/caohunan) · [User Guide](docs/USER_GUIDE.en.md) · [Website](https://flyppttimer.cn/) · [简体中文](README.zh-CN.md)
+[**Download**](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9P57R5FH5JNC) · [Website](https://flyppttimer.cn/)<br>[User guide](docs/USER_GUIDE.en.md) · [Changelog](CHANGELOG.md) · [简体中文](README.zh-CN.md)
 
 </div>
 
----
-
-FlyPPTTimer starts timing automatically the moment you launch a slideshow in Microsoft PowerPoint, WPS Presentation, or full-screen PDF. With notch-style overlays, per-deck page-range timing, multi-monitor support, phone/tablet remote control, **LAN remote desktop**, **multi-PC LAN sync**, **conference stage & secondary display control**, and **Enterprise multi-seat / offline licensing**, it keeps talks, lectures, defenses, and large live events running smoothly on schedule.
-
 <p align="center">
-  <img src="docs/media/readme/v1.20.2/hero-notch-slideshow.jpg" alt="FlyPPTTimer notch timer overlay during a live PowerPoint presentation" width="100%">
+  <a href="docs/media/showcase/en-US/01.webp"><img src="docs/media/showcase/en-US/01.webp" width="100%" alt="A live countdown on the presentation screen and timer controls on a phone"></a>
 </p>
 
-## Quick-Start Video (16 min, Chinese)
+Present with PowerPoint, WPS Presentation or a full-screen PDF. The speaker can see the remaining time, slide number and time on the current slide. A moderator can advance slides from a phone while the event team manages files, watches the presentation PC and switches venue displays.
+
+## Get started
+
+1. **Choose a package.** On 64-bit Windows 10 or 11, use [GitHub Releases](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest) or the [Gitee mirror](https://gitee.com/hona-cao/fly-ppttimer/releases). Unzip Portable on a shared PC, or unzip Setup and run the installer on a permanent workstation.
+2. **Set the clock.** For an eight-minute defense, select Countdown and enter eight minutes. Choose Count up to track elapsed time or Unlimited for an open-ended session.
+3. **Run a slide check.** Start a slideshow in your presentation software. Check which screen shows the timer, advance one slide and end the show.
+
+[16-minute video in Chinese](https://www.bilibili.com/video/BV1jzyszfEAa/) · [Illustrated guide](docs/USER_GUIDE.en.md) · [Release history](https://github.com/Hona-Cao/FlyPPTTimer/releases)
+
+## Start timing with the slideshow
+
+Choose whether starting a slideshow starts the clock and whether exiting resets it. A grace period gives you time to return if you press Esc by mistake. If another full-screen program triggers the timer, add that program to the exclusion list.
 
 <p align="center">
-  <a href="https://www.bilibili.com/video/BV1jzyszfEAa/" target="_blank">
-    <img src="docs/media/readme/quick-start-video-BV1jzyszfEAa.jpg" alt="16-minute FlyPPTTimer walkthrough on Bilibili" width="760">
-  </a>
+  <a href="docs/media/showcase/en-US/02.webp"><img src="docs/media/showcase/en-US/02.webp" width="100%" alt="Time limits for individual presentations"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.bilibili.com/video/BV1jzyszfEAa/"><strong>▶ Watch on Bilibili: 16-Minute FlyPPTTimer Walkthrough</strong></a>
-</p>
+## Choose when to keep the clock running
 
-## Download & Installation
-
-- **GitHub Releases**: [Download Latest](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest) ([All Releases](https://github.com/Hona-Cao/FlyPPTTimer/releases))
-- **Gitee Mirror (China)**: [Gitee Releases](https://gitee.com/hona-cao/fly-ppttimer/releases)
-- **Official Website**: [flyppttimer.cn](https://flyppttimer.cn/)
-
-| Package | Best For | Details |
+| Situation | Mode | What happens |
 | --- | --- | --- |
-| **Portable** (`portable-win-x64.zip`) | USB drives, shared venue PCs, no admin rights | Extract and run; settings stay inside the app folder |
-| **Installer** (`setup-win-x64.zip`) | Personal laptops, dedicated podium/room PCs | Standard setup wizard with Start Menu shortcut and launch-at-startup |
+| Each speaker gets eight minutes | **Automatic** | The timer follows your slideshow start and reset settings. |
+| You switch to a browser or a live demo | **Continuous** | Time keeps running while you are away. Presenting a different file starts a new timer. |
+| The moderator gives the starting signal | **Manual** | You start, pause, resume and stop the clock. Switching decks does not start it. |
 
-> System Requirements: Windows 10 / 11 (64-bit).
-
-## Key Features
-
-### 1. Automatic Slideshow & Page-Range Timing
-
-- **Slideshow Sync**: Works with Microsoft PowerPoint, WPS Presentation, and full-screen PDFs. Starts automatically when a slideshow begins, stops or resets when it ends, and supports an accidental-exit grace window plus a per-file exclusion list.
-- **Flexible Modes**: Countdown, count-up, and unlimited timing, with per-file duration rules.
-- **Page-Range Timing**: Split a single PPT or PDF deck into timed slide ranges (ideal when multiple speakers share one combined deck), automatically starting or resetting the timer on target pages.
-- **Multi-Stage Alerts**: Visual color shifts, flashing cues, and sound alerts in both simple and custom multi-checkpoint modes.
-
-| Duration Rules & Page-Range Timing | Slideshow Sync & Reminders |
-| :---: | :---: |
-| <img src="docs/media/readme/v1.20.2/timer-page-range.png" alt="Duration settings and page-range timing dialog" width="440"> | <img src="docs/media/readme/v1.20.2/reminders-behavior.png" alt="Slideshow behavior and reminder settings" width="440"> |
-
-### 2. Multi-Screen Overlays, Notch Style & Quick Controls
-
-- **Clean Overlays**: Multiple themes, custom fonts/sizes, compact single-line mode, and a sleek edge-docked **Notch** style that stays out of your slide content.
-- **Multi-Monitor Control**: Independent display options for presenter and audience screens, full-screen timer output, per-slide visibility rules, and remembered window positions.
-- **Hotkeys & Touch Support**: Global shortcuts (start/pause, reset, adjust time, show/hide), configurable single/double-click actions for touch whiteboards, and launch-at-startup.
-
-| Appearance, Themes & Notch Style | Hotkeys, Window Actions & Startup |
-| :---: | :---: |
-| <img src="docs/media/readme/v1.20.2/appearance-display.png" alt="Appearance and display settings" width="440"> | <img src="docs/media/readme/v1.20.2/hotkeys-startup.png" alt="Hotkeys and window controls" width="440"> |
-
-### 3. Phone/Tablet Remote, LAN Remote Desktop & Multi-PC Sync (Pro)
-
-- **Scan to Control & Widescreen 3-Column Console**: Connect from any phone, tablet, or laptop browser on the same local network—no companion app required. Automatically expands on iPad and desktop browsers into a side-by-side layout combining Timer, Decks, and Venue Stage Control, with remote timer window positioning, target-screen switching, and slide jump in both edit and slideshow modes.
-- **LAN Remote Desktop (New in v1.21.0)**: Open a standalone browser remote desktop right from the web remote with **Start Viewing / Start Control**, adaptive H.264 / HEVC / JPEG streaming, and monitor switching. Includes pinned PPT shortcut buttons in the top bar (Prev/Next, Start from Beginning/Current, Black Screen, End Show), mobile/tablet trackpad gestures, and automatic pause when backgrounded.
-- **Multi-PC LAN Sync**: Pro PCs on the same LAN automatically discover each other with pairing authorization (Accept / Trust / Reject) and expand into a side-by-side dual-PC console on tablets and desktops.
-- **Browser Stage Display & LAN Upload**: Turn any browser screen into a full-screen stage timer monitor, and wirelessly upload PPT, PDF, or venue media with real-time progress bars.
-
-> Security Notice: LAN Remote Desktop streams over local HTTP and provides full computer input control. Use only on trusted local networks and disable **Allow Remote Desktop** on the host PC when finished.
+The PC and remote share the global timing mode. Override it for an individual file when one speaker needs a different setup.
 
 <p align="center">
-  <img src="docs/media/readme/v1.20.2/remote-widescreen.png" alt="Widescreen 3-column browser remote control console" width="92%">
+  <a href="docs/media/showcase/en-US/03.webp"><img src="docs/media/showcase/en-US/03.webp" width="100%" alt="When to use Automatic, Continuous and Manual timing"></a>
 </p>
+
+## Give speakers a cue to wrap up
+
+For a 15-minute talk, play a sound with three minutes left and flash the timer for the last 30 seconds. Set each cue separately, including custom voice prompts. The remote progress bar marks the reminders. You can also decide whether the clock continues past zero and choose the overtime colors.
 
 <p align="center">
-  <img src="docs/media/readme/v1.20.2/remote-control-window.png" alt="Desktop Remote Control window with QR codes and projection modes" width="560">
+  <a href="docs/media/showcase/en-US/04.webp"><img src="docs/media/showcase/en-US/04.webp" width="100%" alt="Flash and voice reminders"></a>
 </p>
 
-### 4. Conference Stage Control: Backgrounds, Stage Display & Speakers (Pro)
+## Choose who sees the clock
 
-- **Conference Backgrounds & Looping Warm-Up Video**: Display event backdrops, PDF cover slides, or auto-looping warm-up videos on the audience screen whenever idle or between talks—no exposed desktop or awkward switching.
-- **Stage Display & 3-Zone Slideshow**: Dedicated **Stage Display** alongside Backgrounds and Speakers, all supporting ordered **image slideshows**, **click-to-play**, and List / 2- / 3- / 4-column thumbnail views.
-- **Unified Media Library & Speaker Transitions**: Manage local and wirelessly uploaded images/videos in one bottom Media Library with thumbnails and one-click dispatch; link speaker portraits with PPT / PDF decks for smooth transitions without losing window focus.
+With an extended desktop, select only the lectern display to keep the timer off the audience screen. To share the time with everyone, select all screens or open a dedicated timer display.
 
-| Conference Backgrounds & Audience Preview | Speaker Profiles & Linked Decks |
-| :---: | :---: |
-| <img src="docs/media/readme/v1.20.2/venue-backgrounds.png" alt="Conference background settings" width="440"> | <img src="docs/media/readme/v1.20.2/speakers-settings.png" alt="Speaker settings and linked decks" width="440"> |
-
-### 5. Scenario Presets & Presentation Analytics
-
-- **Scenario Presets**: Save complete timer, theme, alert, and stage configurations for different events (conferences, thesis defenses, classes) and switch in one click.
-- **Presentation Review**: Automatically records total session time and per-slide pacing with exportable reports for rehearsal and post-event review.
+- **Keep text visible.** Set the anchor and offsets, dock the timer at the screen edge or fit the timer, slide number and slide time on one line.
+- **Make the digits readable.** Adjust the font, colors and opacity. The remote can still show detected slide numbers and slide time when those fields are hidden on the PC timer.
+- **Reuse a setup.** Save separate presets for lectures, defenses and meetings. Assign keyboard shortcuts to frequent actions.
 
 <p align="center">
-  <img src="docs/media/readme/v1.20.2/scenarios.png" alt="Scenario presets" width="480">
+  <a href="docs/media/showcase/en-US/05.webp"><img src="docs/media/showcase/en-US/05.webp" width="100%" alt="Compact timer with slide number and slide time"></a>
 </p>
 
-## Free, Pro & Enterprise
+## Run the talk from a phone or tablet
 
-Core presentation timing features are **free forever** for personal talks, classes, and defenses. **Pro** adds remote control, LAN remote desktop, multi-PC sync, and live conference stage management with a built-in **7-day full-feature trial**. **Enterprise** adds centralized multi-seat management and offline activation for organizations and air-gapped venues.
+Connect both devices to the same trusted local network. Start the remote service on the PC, then scan the phone remote QR code or open the control link in a browser.
+
+Swipe between the timer, slides and venue pages. Start from the beginning or the current slide, step forward or back, jump to a page, blank the screen or end the show. Give the speaker another 30 seconds or a minute with one tap.
+
+For a speaker who only needs the clock, share the read-only browser display. Keep the control link and QR code private.
+
+<p align="center">
+  <a href="docs/media/showcase/en-US/06.webp"><img src="docs/media/showcase/en-US/06.webp" width="100%" alt="Timer and slide controls on a phone"></a>
+</p>
+
+## Handle an unexpected dialog from the control desk
+
+Enable Remote Desktop to watch the presentation PC inside your workspace or in a separate full-screen tab. Select a monitor and set the resolution and frame rate, or let the automatic mode adapt to the network.
+
+Several devices can watch together. Request control to dismiss a dialog, switch windows or enter text. One device holds control until it releases it or disconnects. Use a mouse and keyboard on a computer or trackpad gestures on a phone or tablet.
+
+<p align="center">
+  <a href="docs/media/showcase/en-US/07.webp"><img src="docs/media/showcase/en-US/07.webp" width="100%" alt="Viewing the presentation PC from the browser"></a>
+</p>
+
+## Prepare a queue for several speakers
+
+Add decks and PDFs in speaking order. Search by filename, filter by format, reorder files or hide an item until you need it. Each file can have its own duration, timing mode and timer switch.
+
+**Sharing a deck?** Assign a duration to each slide range. If the first speaker covers slides 1–10, the next speaker’s timing rule can start at slide 11.
+
+**Replacing a file?** Select it on your current device to transfer it over the local network. If the file is already on the presentation PC, enable file browsing and select it there instead. Select multiple items in the media library and send them to the appropriate list.
+
+<p align="center">
+  <a href="docs/media/showcase/en-US/08.webp"><img src="docs/media/showcase/en-US/08.webp" width="100%" alt="The presentation queue on a phone"></a>
+</p>
+
+## Switch between the stage and the slides
+
+- **Backdrops.** Play an opening video or show the event artwork. Restore the backdrop automatically after a talk.
+- **Speaker introductions.** Link a speaker image to a presentation. Turn off instant playback to select an item before sending it to the screen.
+- **Image playlists.** Pick images in order, check the numbers on the thumbnails, then confirm the sequence and choose an interval.
+- **Stage Display.** Open the link on another device on the same network and connect it to a projector. This screen can show media independently of the read-only clock.
+
+<p align="center">
+  <a href="docs/media/showcase/en-US/09.webp"><img src="docs/media/showcase/en-US/09.webp" width="100%" alt="Numbered backdrop playlist"></a>
+</p>
+
+## Manage several rooms in one browser
+
+Discover and pair presentation PCs on the local network. Switch rooms using the device tabs or open one room separately. Check the active device name before advancing a slide.
+
+In layout editing mode, drag panels to dock, group or float them. On a tablet, press and hold inside a panel to move it. Drag a divider to resize it. Finish editing to use the controls again.
+
+<p align="center">
+  <a href="docs/media/showcase/en-US/10.webp"><img src="docs/media/showcase/en-US/10.webp" width="100%" alt="Device tabs for the main hall and a breakout room"></a>
+</p>
+
+## Review a rehearsal
+
+Check total duration and time per slide to see where to trim a talk. Save a rehearsal as a baseline, compare your pace during later runs or export a report to discuss with the team.
+
+## Help and feedback
+
+- [User guide](docs/USER_GUIDE.en.md) · [Report an issue](https://github.com/Hona-Cao/FlyPPTTimer/issues) · [Support the author](https://afdian.com/a/caohunan) · [Star history](https://star-history.com/#Hona-Cao/FlyPPTTimer&Date)
+- [Email the author](mailto:caohunan@foxmail.com) · QQ community **1019155045**
+- [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Trademarks](TRADEMARKS.md)
+
+## Compare editions
 
 | Feature | Free | Pro | Enterprise |
 | --- | :---: | :---: | :---: |
-| Auto timing for PowerPoint, WPS & full-screen PDF | ✅ | ✅ | ✅ |
-| Per-deck duration rules & page-range timing | ✅ | ✅ | ✅ |
-| Countdown / count-up / unlimited modes & multi-stage alerts | ✅ | ✅ | ✅ |
-| Themes, Notch overlay, multi-screen & hotkeys | ✅ | ✅ | ✅ |
-| Scenario presets & presentation pacing reports | ✅ | ✅ | ✅ |
-| Phone / tablet browser remote & LAN file upload | — | ✅ | ✅ |
-| LAN Remote Desktop (view / control / adaptive quality) | — | ✅ | ✅ |
-| Multi-PC LAN sync (auto discovery & dual-PC console) | — | ✅ | ✅ |
-| Full-screen Browser Timer Display (stage confidence monitor) | — | ✅ | ✅ |
-| Conference backgrounds, warm-up video, Stage Display & speakers | — | ✅ | ✅ |
-| Centralized multi-seat sub-keys, seat recovery & offline activation | — | — | ✅ |
-
-### Get Pro or Enterprise
-
-**Personal Pro**: Purchase directly on **[Afdian · FlyPPTTimer](https://afdian.com/a/caohunan)**:
-
-- **3 Months**: ¥5 CNY
-- **1 Year**: ¥10 CNY
-- **Lifetime**: ¥20 CNY
-
-> **Instant Auto-Activation**: Clicking **Purchase** inside the app opens Afdian checkout and activates Pro automatically within **2–3 seconds** after payment. You can also deactivate a device anytime inside the app to transfer your license to another PC. Legacy manual activation keys remain supported.
-
-**Enterprise / Volume Licensing**: Issue online sub-keys and device-bound offline sub-keys from a management PC for conference venues, campuses, and offline rooms. Send your **seat count and license duration** to `caohunan@foxmail.com`.
-
-## FAQ
-
-**Why does Windows Defender / SmartScreen warn on first run?**  
-FlyPPTTimer is independently developed and not signed with a commercial EV certificate, so SmartScreen may show an unknown publisher prompt. Always download directly from [GitHub Releases](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest), [Gitee Releases](https://gitee.com/hona-cao/fly-ppttimer/releases), or [flyppttimer.cn](https://flyppttimer.cn/).
-
-**Which presentation apps are supported?**  
-Microsoft PowerPoint, WPS Presentation, and full-screen PDF viewing in common browsers and PDF readers.
-
-**Does remote control require internet access?**  
-No. Your presentation PC and phone/tablet only need to be on the same local network (or a phone hotspot).
-
-**Where can I find the full documentation?**  
-See the complete [User Guide](docs/USER_GUIDE.en.md).
-
-## Feedback & Links
-
-- **Issues & Feature Requests**: [GitHub Issues](https://github.com/Hona-Cao/FlyPPTTimer/issues)
-- **Email**: `caohunan@foxmail.com`
-- **QQ Group**: `1019155045`
-- **License**: See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-## Star History
-
-<a href="https://star-history.com/#Hona-Cao/FlyPPTTimer&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Hona-Cao/FlyPPTTimer&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Hona-Cao/FlyPPTTimer&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Hona-Cao/FlyPPTTimer&type=Date" />
- </picture>
-</a>
+| Three timing modes, file and slide-range rules | ✓ | ✓ | ✓ |
+| Timer appearance, multiple displays and shortcuts | ✓ | ✓ | ✓ |
+| Sounds, flashes and basic timing records | ✓ | ✓ | ✓ |
+| Saved presets | 1 | Up to 8 | Up to 8 |
+| Multiple reminders, voice cues and rehearsal comparison | — | ✓ | ✓ |
+| Browser remote, file transfers and read-only timer display | — | ✓ | ✓ |
+| Remote desktop, multiple PCs, venue controls and Stage Display | — | ✓ | ✓ |
+| Issue codes, reclaim seats and activate devices offline | — | — | ✓ |
+| Get started | Free | [Afdian](https://afdian.com/a/caohunan) · 7-day trial | [Contact the author](mailto:caohunan@foxmail.com) |
+| Activation | None required | Start a purchase in the app or enter a code. Deactivate before switching PCs. | Online or offline codes issued by an administrator |
+| License term | Unlimited | 3 months ¥5 / 1 year ¥10 / lifetime ¥20 | By device count and term |
