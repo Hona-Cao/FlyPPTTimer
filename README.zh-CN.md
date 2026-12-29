@@ -8,7 +8,7 @@
 <a href="https://github.com/Hona-Cao/FlyPPTTimer/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/Hona-Cao/FlyPPTTimer?style=flat-square&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC"></a>
 <a href="https://flyppttimer.cn/"><img alt="官方网站" src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-flyppttimer.cn-087F78?style=flat-square"></a>
 <a href="https://afdian.com/a/caohunan"><img alt="爱发电" src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-FlyPPTTimer-946CE6?style=flat-square"></a>
-<a href="https://github.com/Hona-Cao/FlyPPTTimer/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat-square&label=Stars"></a>
+<a href="https://github.com/Hona-Cao/FlyPPTTimer"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/Hona-Cao/FlyPPTTimer?style=flat-square&label=Stars"></a>
 
 [**下载最新版**](https://github.com/Hona-Cao/FlyPPTTimer/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9P57R5FH5JNC) · [官网](https://flyppttimer.cn/)<br>[使用教程](docs/USER_GUIDE.zh-CN.md) · [更新日志](CHANGELOG.md) · [English](README.md)
 
